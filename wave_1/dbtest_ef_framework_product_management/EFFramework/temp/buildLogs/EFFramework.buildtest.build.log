@@ -1,0 +1,1152 @@
+[2025-08-08 03:45:41 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Serilog.Core.Logger initialized with log file path: /QNet/Logs/QnetTransform.CLI-.txt
+[2025-08-08 03:45:41 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : LLM model: CLAUDE_3_7_SONNET_20250219_V1_0
+[2025-08-08 03:45:41 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Parsed feature flag values: enable-job-queue, enable-claude-3.7-model, enable-razor-view-porting, enable-custom-startup-porting, enable-buildtest-workflow, enable-natural-language-summarization, enable-metering, enable-off-mps
+[2025-08-08 03:45:41 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Building the service provider.
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Application initialization took 0 seconds.
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 AWSSDK: Failed to find AWS credentials for the profile default
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 AWSSDK: Found credentials using the AWS SDK's default credential search
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 AWSSDK: Failed to find AWS credentials for the profile default
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 AWSSDK: Found credentials using the AWS SDK's default credential search
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Registered filter(s): [UnsupportedProjectTypeFilter;NetStandardProjectsFilter;NewerTargetFrameworkProjectFilter]
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.SelfDebugging.Services.BatchErrorFixGenerator: HParams: max (syntax, build) feedback rounds = (5, 5).
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Run StartHeartbeatInBackground
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : The tempfs directory already exists
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Successfully mounted the tmpfs
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CreateArtifactDownloadUrl
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Create Download URL Endpoint]
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactDownloadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034542Z
+x-amz-content-sha256: 319adb1b33ec81624b5053e93495c28c126332b0d560792407caec9304721d5c
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=b170b02a662a5ecdd3ba0ab614606a4d296dbfa9c723bea08c2ba32d0e0f96c0
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactDownloadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034542Z
+x-amz-content-sha256: 319adb1b33ec81624b5053e93495c28c126332b0d560792407caec9304721d5c
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=b170b02a662a5ecdd3ba0ab614606a4d296dbfa9c723bea08c2ba32d0e0f96c0
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 154.7712ms - 200
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:45:42 GMT
+Connection: keep-alive
+x-amzn-RequestId: 7b81f1d9-d390-491d-a25c-7c2b050b58d9
+Content-Type: application/json
+Content-Length: 1612
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 178.9441ms - 200
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:45:42 GMT
+Connection: keep-alive
+x-amzn-RequestId: 7b81f1d9-d390-491d-a25c-7c2b050b58d9
+Content-Type: application/json
+Content-Length: 1612
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Create Download URL Endpoint]
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactDownloadUrl response headers
+Date - Fri, 08 Aug 2025 03:45:42 GMT
+Connection - keep-alive
+x-amzn-RequestId - 7b81f1d9-d390-491d-a25c-7c2b050b58d9
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactDownloadUrl: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"artifactId":"19d435b4-b596-4299-8302-800d325e8ad8"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CreateArtifactDownloadUrl
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034542Z
+x-amz-content-sha256 - 319adb1b33ec81624b5053e93495c28c126332b0d560792407caec9304721d5c
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=b170b02a662a5ecdd3ba0ab614606a4d296dbfa9c723bea08c2ba32d0e0f96c0
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:45:42 GMT
+Connection - keep-alive
+x-amzn-RequestId - 7b81f1d9-d390-491d-a25c-7c2b050b58d9
+
+
+CreateArtifactDownloadUrlResponse: null
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request GET https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/19d435b4-b596-4299-8302-800d325e8ad8/0?response-content-disposition=attachment%3B%20filename%3D%22at-19d435b4-b596-4299-8302-800d325e8ad8.zip%22&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIGW5b%2Fl%2BQUmFlB9Gcp64XTquFZBqJfAxv5%2FLHxyK%2BuShAiEAptOuZIwuUL7TbzSftIA4JwxC06clpuKb18jeeXOPBgAqpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDFJpniJVmLW6Lfg8fir5AU1LJNNYDLdo4JklAKkxz8o6yK2RdDa4y8cyqdVMTMWPIp5wyJkq7Ic4EygQxQuv7Pl1osZKHREOJCd5ciV6uXhRq0xnwjPr%2Fk7w%2FOdiCCFZPb0iCou2RT6mGwn9T7Qt80qGLv%2FgjdwR8cRYIM65CuPvw60yYw0og%2B8ECyN%2BR0mQpOvikH1i2G%2BGgkdlnNWdgXIK6BVZHg3BpVuz3YQwFN9dU7zc%2BqHZ6v5S8zuXwkjcfiiymSLn2qwfetAdjcSVFkmAAykxtek6LwObvJkRTwzeGxYjA0c9CZDfHXNdbVdZhFjA%2BG%2BMmqqPfosEV2lEEs8wcsfTErfcezDm5dXEBjqPAVSrIgFIpfuRbjNQgf5kqpQ7Nwgrf21WolRj7CzZ4ZC0tfHhsC%2FGuZbQhOsuzlea1jLJSedEBtc00Zz1rG0kWFlVh1IwvvRumH5vDMG%2Bt8anZd8YwleHTp7MEXXBTQckine1NRJLBGBfZk4MmkWqONvMI%2BfZAvo6o7l2j%2Bei8vo23x5dA59QbZil7qwSoAQa&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034542Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAUQ4L3QACGCORVACX%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=60&X-Amz-Signature=3a0b665b76a548a7855d79b0faf592dc1a9e0535ed589034ce2484bb12d6e729
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request GET https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/19d435b4-b596-4299-8302-800d325e8ad8/0?response-content-disposition=attachment%3B%20filename%3D%22at-19d435b4-b596-4299-8302-800d325e8ad8.zip%22&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIGW5b%2Fl%2BQUmFlB9Gcp64XTquFZBqJfAxv5%2FLHxyK%2BuShAiEAptOuZIwuUL7TbzSftIA4JwxC06clpuKb18jeeXOPBgAqpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDFJpniJVmLW6Lfg8fir5AU1LJNNYDLdo4JklAKkxz8o6yK2RdDa4y8cyqdVMTMWPIp5wyJkq7Ic4EygQxQuv7Pl1osZKHREOJCd5ciV6uXhRq0xnwjPr%2Fk7w%2FOdiCCFZPb0iCou2RT6mGwn9T7Qt80qGLv%2FgjdwR8cRYIM65CuPvw60yYw0og%2B8ECyN%2BR0mQpOvikH1i2G%2BGgkdlnNWdgXIK6BVZHg3BpVuz3YQwFN9dU7zc%2BqHZ6v5S8zuXwkjcfiiymSLn2qwfetAdjcSVFkmAAykxtek6LwObvJkRTwzeGxYjA0c9CZDfHXNdbVdZhFjA%2BG%2BMmqqPfosEV2lEEs8wcsfTErfcezDm5dXEBjqPAVSrIgFIpfuRbjNQgf5kqpQ7Nwgrf21WolRj7CzZ4ZC0tfHhsC%2FGuZbQhOsuzlea1jLJSedEBtc00Zz1rG0kWFlVh1IwvvRumH5vDMG%2Bt8anZd8YwleHTp7MEXXBTQckine1NRJLBGBfZk4MmkWqONvMI%2BfZAvo6o7l2j%2Bei8vo23x5dA59QbZil7qwSoAQa&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034542Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAUQ4L3QACGCORVACX%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=60&X-Amz-Signature=3a0b665b76a548a7855d79b0faf592dc1a9e0535ed589034ce2484bb12d6e729
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 205.1473ms - 200
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+x-amz-id-2: IxcWZYZh5zrJp15PmW43nnnUV1Q3giz+WH9MZ8z77M6vOymU9mCAyTPZ99V7BSEpXvEfi/xin5g=
+x-amz-request-id: SMQBXMAFVW8Z4WSA
+Date: Fri, 08 Aug 2025 03:45:43 GMT
+ETag: "8cac8d1dd17f2141dc799de24b40eeb4"
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzE5ZDQzNWI0LWI1OTYtNDI5OS04MzAyLTgwMGQzMjVlOGFkOC8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+x-amz-version-id: mOVdvhlMzlEAUm_bPGaDJPco301ztM51
+Accept-Ranges: bytes
+Server: AmazonS3
+Last-Modified: Fri, 08 Aug 2025 03:42:47 GMT
+Content-Disposition: attachment; filename="at-19d435b4-b596-4299-8302-800d325e8ad8.zip"
+Content-Type: application/zip
+Content-Length: 68961674
+
+[2025-08-08 03:45:42 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 206.9144ms - 200
+[2025-08-08 03:45:42 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+x-amz-id-2: IxcWZYZh5zrJp15PmW43nnnUV1Q3giz+WH9MZ8z77M6vOymU9mCAyTPZ99V7BSEpXvEfi/xin5g=
+x-amz-request-id: SMQBXMAFVW8Z4WSA
+Date: Fri, 08 Aug 2025 03:45:43 GMT
+ETag: "8cac8d1dd17f2141dc799de24b40eeb4"
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzE5ZDQzNWI0LWI1OTYtNDI5OS04MzAyLTgwMGQzMjVlOGFkOC8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+x-amz-version-id: mOVdvhlMzlEAUm_bPGaDJPco301ztM51
+Accept-Ranges: bytes
+Server: AmazonS3
+Last-Modified: Fri, 08 Aug 2025 03:42:47 GMT
+Content-Disposition: attachment; filename="at-19d435b4-b596-4299-8302-800d325e8ad8.zip"
+Content-Type: application/zip
+Content-Length: 68961674
+
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Download succeeded from url='https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/19d435b4-b596-4299-8302-800d325e8ad8/0?response-content-disposition=attachment%3B%20filename%3D%22at-19d435b4-b596-4299-8302-800d325e8ad8.zip%22&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIGW5b%2Fl%2BQUmFlB9Gcp64XTquFZBqJfAxv5%2FLHxyK%2BuShAiEAptOuZIwuUL7TbzSftIA4JwxC06clpuKb18jeeXOPBgAqpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDFJpniJVmLW6Lfg8fir5AU1LJNNYDLdo4JklAKkxz8o6yK2RdDa4y8cyqdVMTMWPIp5wyJkq7Ic4EygQxQuv7Pl1osZKHREOJCd5ciV6uXhRq0xnwjPr%2Fk7w%2FOdiCCFZPb0iCou2RT6mGwn9T7Qt80qGLv%2FgjdwR8cRYIM65CuPvw60yYw0og%2B8ECyN%2BR0mQpOvikH1i2G%2BGgkdlnNWdgXIK6BVZHg3BpVuz3YQwFN9dU7zc%2BqHZ6v5S8zuXwkjcfiiymSLn2qwfetAdjcSVFkmAAykxtek6LwObvJkRTwzeGxYjA0c9CZDfHXNdbVdZhFjA%2BG%2BMmqqPfosEV2lEEs8wcsfTErfcezDm5dXEBjqPAVSrIgFIpfuRbjNQgf5kqpQ7Nwgrf21WolRj7CzZ4ZC0tfHhsC%2FGuZbQhOsuzlea1jLJSedEBtc00Zz1rG0kWFlVh1IwvvRumH5vDMG%2Bt8anZd8YwleHTp7MEXXBTQckine1NRJLBGBfZk4MmkWqONvMI%2BfZAvo6o7l2j%2Bei8vo23x5dA59QbZil7qwSoAQa&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034542Z&X-Amz-SignedHeaders=host&X-Amz-Credential=ASIAUQ4L3QACGCORVACX%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=60&X-Amz-Signature=3a0b665b76a548a7855d79b0faf592dc1a9e0535ed589034ce2484bb12d6e729'
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Successfully downloaded input artifacts to /tmp/tempfspartition/QnetTransformArtifacts/input.zip.
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Start to copy source code files to original source code folder for reference check.
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Successfully copied source code files to original source code folder.
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: ParseRequirementJson
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : ============ CODE FOLDER PATH CHANGE ==============
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: Found transformedCode folder path /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: Switching _codeFolderPath from /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode -> /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : ============ CODE FOLDER PATH CHANGE ==============
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/requirementOrigin.json file exists? True
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: Attempting to parse existing file /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/requirementOrigin.json
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Original project target framework for [EFFramework.csproj]: [v4.8]
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Requested project target framework: net8.0
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: ParseRequirementJson
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/requirementOrigin.json file exists? True
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTestExecutor: Attempting to parse existing file /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/requirementOrigin.json
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Original project target framework for [EFFramework.csproj]: [v4.8]
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Requested project target framework: net8.0
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Services.MdeSetupService: Local nuget source path is: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/mde-local-nuget-source 
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTest _transformSourcePath: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : BuildTest _codeFolderPath: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : time elapsed in calculating folder size 14 ms
+[2025-08-08 03:45:43 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Unzipped artifact size in BuildTest Workflow is 106668282 bytes
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Running Dotnet Build
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Build.Services.IBuildService: IBuildService::Build method arguments:applyFilter-[False] excludedProjects -[Null]
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Start LiteBuildSolutionAsync on /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Package Reference will be restored from nuget
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: solutionPackagesPath: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/packages
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: packageOutput: /tmp/tempfspartition/QnetTransformArtifacts/packages
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Done ParseSolution... 
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Try to find TargetFramework from parsing csproj
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Catch Raw TargetFramework from project file [net8.0] from [EFFramework]
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Convert TargetFramework for reference loader [net8.0]
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Raw TargetFramework in [EFFramework] : net8.0
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: SDK path: /tmp/tempfspartition/QnetTransformArtifacts/sdk
+[2025-08-08 03:45:44 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Downloading [Microsoft.NETCore.App.Ref,Microsoft.AspNetCore.App.Ref] SDK assemblies for targetframework net8.0 in project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Added 163 sdk assemblies in /tmp/tempfspartition/QnetTransformArtifacts/sdk/Microsoft.NETCore.App.Ref.8.0.0/ref for project EFFramework
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer:  SDK reference for targetframework net8.0 Already exist , skip download
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Added 138 sdk assemblies in /tmp/tempfspartition/QnetTransformArtifacts/sdk/Microsoft.AspNetCore.App.Ref.8.0.0/ref for project EFFramework
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: BaseReferenceLoader: Find 301 sdk assemblies for project EFFramework.csproj
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Starting nuget restore. currentPath: /QNet, nugetConfigPath: , packageConfigPath: EFFramework.csproj, pkgOutputPath: /tmp/tempfspartition/QnetTransformArtifacts/packages, useDotnetCli: True
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Running: dotnet restore /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj --packages /tmp/tempfspartition/QnetTransformArtifacts/packages /p:NoWarn=\"NU1605;NU1101;NU1903;NU1608;NU1701\"
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Nuget restore output starts.
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e 
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Welcome to .NET 8.0!
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e ---------------------
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e SDK Version: 8.0.413
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e 
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Telemetry
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e ---------
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e The .NET tools collect usage data in order to help us improve your experience. It is collected by Microsoft and shared with the community. You can opt-out of telemetry by setting the DOTNET_CLI_TELEMETRY_OPTOUT environment variable to '1' or 'true' using your favorite shell.
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e 
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Read more about .NET CLI Tools telemetry: https://aka.ms/dotnet-cli-telemetry
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e 
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e ----------------
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Installed an ASP.NET Core HTTPS development certificate.
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e To trust the certificate, view the instructions: https://aka.ms/dotnet-https-linux
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e 
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e ----------------
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Write your first app: https://aka.ms/dotnet-hello-world
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Find out what's new: https://aka.ms/dotnet-whats-new
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Explore documentation: https://aka.ms/dotnet-docs
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Report issues and find source on GitHub: https://github.com/dotnet/core
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli
+[2025-08-08 03:45:46 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e --------------------------------------------------------------------------------------
+[2025-08-08 03:45:47 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e   Determining projects to restore...
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e   Restored /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj (in 2.33 sec).
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: 381d7e9e Nuget restore output ends.
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Searching for reference System.ComponentModel.DataAnnotations with hint path $(MSBuildProgramFiles32)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8\System.ComponentModel.DataAnnotations.dll
+[2025-08-08 03:45:49 ERR] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Fail to get nuget reference [], hint path: $(MSBuildProgramFiles32)/Reference Assemblies/Microsoft/Framework/.NETFramework/v4.8/System.ComponentModel.DataAnnotations.dll
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Searching for reference EntityFramework.SqlServer with hint path packages\EntityFramework.6.5.0\lib\net45\EntityFramework.SqlServer.dll
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Found reference EntityFramework.SqlServer at path /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/packages/EntityFramework.6.5.0/lib/net45/EntityFramework.SqlServer.dll
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: Unable to find midtransform third party package folder /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/references/thirdpartypackages
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: SDKStyleProjectReferenceLoader: Find 13 nuget packages for project EFFramework
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.ReferenceLoader.ReferenceAnalyzer: SDKStyleProjectReferenceLoader: Find 311 packages for project [EFFramework] with nugetConfig ''
+[2025-08-08 03:45:49 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Try LiteBuildSolution with referencesMap in MsBuild Workspace
+[2025-08-08 03:45:50 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading the Workspace (Solution): /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:50 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading the Solution Done: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:50 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: 
+[2025-08-08 03:45:50 ERR] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: BuildMsWorkspace(liteBuildAnalyzeRequest) failed
+System.AggregateException: One or more errors occurred. (One or more errors occurred. (An exception of type System.InvalidOperationException was thrown: Failed to find all versions of .NET Core MSBuild. Call to hostfxr_resolve_sdk2. There may be more details in stderr.))
+ ---> System.AggregateException: One or more errors occurred. (An exception of type System.InvalidOperationException was thrown: Failed to find all versions of .NET Core MSBuild. Call to hostfxr_resolve_sdk2. There may be more details in stderr.)
+ ---> Microsoft.CodeAnalysis.MSBuild.Rpc.RemoteInvocationException: An exception of type System.InvalidOperationException was thrown: Failed to find all versions of .NET Core MSBuild. Call to hostfxr_resolve_sdk2. There may be more details in stderr.
+   at Microsoft.CodeAnalysis.MSBuild.Rpc.RpcClient.InvokeCoreAsync(Int32 targetObject, String methodName, List`1 parameters, Type expectedReturnType, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.Rpc.RpcClient.InvokeAsync[T](Int32 targetObject, String methodName, List`1 parameters, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.Rpc.RemoteBuildHost.LoadProjectFileAsync(String projectFilePath, String languageName, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.Worker.DoOperationAndReportProgressAsync[TResult](ProjectLoadOperation operation, String projectPath, String targetFramework, Func`1 doFunc)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.Worker.LoadProjectFileInfosAsync(String projectPath, DiagnosticReportingOptions reportingOptions, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.Worker.LoadProjectInfosFromPathAsync(String projectPath, DiagnosticReportingOptions reportingOptions, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.Worker.LoadAsync(CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.LoadProjectInfoAsync(String projectFilePath, ProjectMap projectMap, IProgress`1 progress, ILogger msbuildLogger, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildProjectLoader.LoadProjectInfoAsync(String projectFilePath, ProjectMap projectMap, IProgress`1 progress, ILogger msbuildLogger, CancellationToken cancellationToken)
+   at Microsoft.CodeAnalysis.MSBuild.MSBuildWorkspace.OpenProjectAsync(String projectFilePath, ILogger msbuildLogger, IProgress`1 progress, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Codelyzer.Analysis.Build.ProjectBuildHandler.MsWorkspaceBuild(Dictionary`2 metadataReferences, MSBuildWorkspace workspace, List`1 extraMetaReferences, Boolean includingRazorCompiler)
+   at Codelyzer.Analysis.Build.WorkspaceBuilder.BuildMsWorkspace(LiteBuildAnalyzeRequest liteBuildAnalyzeRequest)
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Codelyzer.Analysis.Build.WorkspaceBuilder.LiteBuildSolution(LiteBuildAnalyzeRequest liteBuildAnalyzeRequest)
+[2025-08-08 03:45:50 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Try LiteBuildSolution with referencesMap and codeFilesMap directly
+[2025-08-08 03:45:50 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading the Workspace (Solution): /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:50 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading the Solution Done: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:45:50 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: 
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: EFFramework.csproj Raw diagnostic BuildError Count in SyntaxOnlyBuild 0
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: EFFramework.csproj Lite Build Error Count in SyntaxOnlyBuild 0
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading project EFFramework for project type detection.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Successfully processed .csproj file for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj: {"Sdk":"Microsoft.NET.Sdk","IsNetCore":true,"Properties":{"AssemblyName":"EFFramework","AutoGenerateBindingRedirects":"true","Deterministic":"true","OutputType":"Exe","PlatformTarget":"AnyCPU","RootNamespace":"EFFramework","TargetFramework":"net8.0"},"NugetDependencies":["EntityFramework","System.ComponentModel.DataAnnotations","EntityFramework.SqlServer"],"ContentFilesMap":{}}.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Starting quick detection for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Quick detection completed with remaining types: ConsoleApp.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Starting syntax tree detection for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Syntax tree detection: detected ConsoleApp in /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Program.cs.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Syntax tree detection completed, returning result: ConsoleApp.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading project EFFramework for project type detection.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Successfully processed .csproj file for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj: {"Sdk":"Microsoft.NET.Sdk","IsNetCore":true,"Properties":{"AssemblyName":"EFFramework","AutoGenerateBindingRedirects":"true","Deterministic":"true","OutputType":"Exe","PlatformTarget":"AnyCPU","RootNamespace":"EFFramework","TargetFramework":"net8.0"},"NugetDependencies":["EntityFramework","System.ComponentModel.DataAnnotations","EntityFramework.SqlServer"],"ContentFilesMap":{}}.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Starting DB access pattern detection for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Quick detection: EntityFramework6 passed initial checks.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Loading project EFFramework for project type detection.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Successfully processed .csproj file for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj: {"Sdk":"Microsoft.NET.Sdk","IsNetCore":true,"Properties":{"AssemblyName":"EFFramework","AutoGenerateBindingRedirects":"true","Deterministic":"true","OutputType":"Exe","PlatformTarget":"AnyCPU","RootNamespace":"EFFramework","TargetFramework":"net8.0"},"NugetDependencies":["EntityFramework","System.ComponentModel.DataAnnotations","EntityFramework.SqlServer"],"ContentFilesMap":{}}.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Starting DB provider pattern detection for /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj.
+[2025-08-08 03:45:52 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: Quick detection: "MsSqlServer" passed initial checks.
+[2025-08-08 03:45:53 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 Codelyzer.LiteBuild.Analysis.LiteBuildAnalysis: End LiteBuildSolutionAsync on /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln, LiteBuildSolutionAsyncSeconds=8.6626138
+[2025-08-08 03:45:53 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Build.Services.IBuildService: Executing Dotnet Command with Arguments: build /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln --property:WarningLevel=0 /clp:ErrorsOnly
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : No lines in the build output matched any of the expected error patterns.
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj has project type(s): ConsoleApp
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : unsupportedProjectTypesList: WPF, Xamarin, WinForms, AspNetWebForms
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Should filter based on project types: False
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Found framework in map for EFFramework.csproj: 'v4.8'
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj has project type(s): ConsoleApp
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : unsupportedProjectTypesList: WPF, Xamarin, WinForms, AspNetWebForms
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Should filter based on project types: False
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Found framework in map for EFFramework.csproj: 'v4.8'
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::ProjectLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"67a4ab32ff64affe6d2f5c05751a487aa3527d3aced60f51e8f9df45f8b2de6d","projectName":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj","Index":"qnet_project_statics","originalFramework":null,"targetFramework":"v4.8","jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","packageReferences":[{"identifier":"EntityFramework","version":"6.5.1","assembly-location":"/tmp/tempfspartition/QnetTransformArtifacts/packages/entityframework/6.5.1/lib/netstandard2.1/EntityFramework.dll"}],"projectFileNames":["DataAccess/ProductRepository.cs","DataAccess/ProductDbContext.cs","Models/Supplier.cs","Models/ProductStats.cs","Models/Category.cs","Models/ProductHistory.cs","Models/Product.cs","Business/ProductService.cs","CLI/CommandLineInterface.cs","Program.cs"],"projectDependencyTree":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj, []","region":"us-east-1"}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"8899b0d21e2056dcae090347a24401170e0cc9b61f0a2845948985683d47e561","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/DataAccess/ProductRepository.cs","Index":"qnet_file_statics","FileName":"DataAccess/ProductRepository.cs","apiInvocations":["System.Diagnostics.Debug.WriteLine(string?)","System.Collections.Generic.IEnumerable<TSource>.ToList<TSource>()","System.Linq.IQueryable<T>.Include<T, TProperty>(System.Linq.Expressions.Expression<System.Func<T, TProperty>>)","System.Linq.IQueryable<TSource>.FirstOrDefault<TSource>(System.Linq.Expressions.Expression<System.Func<TSource, bool>>)","System.Linq.IQueryable<TSource>.OrderBy<TSource, TKey>(System.Linq.Expressions.Expression<System.Func<TSource, TKey>>)","System.Linq.IQueryable<TSource>.Where<TSource>(System.Linq.Expressions.Expression<System.Func<TSource, bool>>)","string.Contains(string)","System.Linq.IQueryable<TSource>.OrderByDescending<TSource, TKey>(System.Linq.Expressions.Expression<System.Func<TSource, TKey>>)","System.Linq.IQueryable<TSource>.FirstOrDefault<TSource>()","System.Data.Entity.DbSet<TEntity>.Add(TEntity)","System.Data.Entity.DbContext.SaveChanges()","System.Data.Entity.DbSet<TEntity>.Find(params object[])","System.Data.Entity.Infrastructure.DbPropertyValues.SetValues(object)","System.Data.Entity.DbContext.Entry<TEntity>(TEntity)","System.Data.Entity.DbSet<TEntity>.Remove(TEntity)","System.Data.Entity.Database.BeginTransaction()","System.Action.Invoke()","System.Data.Entity.DbContextTransaction.Commit()","System.Data.Entity.DbContextTransaction.Rollback()","System.Data.Entity.DbContext.Dispose()"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.Collections.Generic","System.Data.Entity","System.Linq","EFFramework.Models"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"fa8c036ad2fed60e8467848a59b830a2899a3045d88e6538160ae8134070a563","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/DataAccess/ProductDbContext.cs","Index":"qnet_file_statics","FileName":"DataAccess/ProductDbContext.cs","apiInvocations":["System.Data.Entity.Database.SetInitializer<TContext>(System.Data.Entity.IDatabaseInitializer<TContext>)","System.Data.Entity.ModelConfiguration.EntityTypeConfiguration<TEntityType>.HasKey<TKey>(System.Linq.Expressions.Expression<System.Func<TEntityType, TKey>>)","System.Data.Entity.ModelConfiguration.EntityTypeConfiguration<TEntityType>.ToTable(string)","System.Data.Entity.DbModelBuilder.Entity<TEntityType>()","System.Data.Entity.ModelConfiguration.Configuration.PrimitivePropertyConfiguration.HasDatabaseGeneratedOption(System.ComponentModel.DataAnnotations.Schema.DatabaseGeneratedOption?)","System.Data.Entity.ModelConfiguration.Configuration.StructuralTypeConfiguration<TStructuralType>.Property<T>(System.Linq.Expressions.Expression<System.Func<TStructuralType, T>>)","System.Data.Entity.ModelConfiguration.Configuration.StringPropertyConfiguration.HasMaxLength(int?)","System.Data.Entity.ModelConfiguration.Configuration.StringPropertyConfiguration.IsRequired()","System.Data.Entity.ModelConfiguration.Configuration.StructuralTypeConfiguration<TStructuralType>.Property(System.Linq.Expressions.Expression<System.Func<TStructuralType, string>>)","System.Data.Entity.ModelConfiguration.Configuration.DecimalPropertyConfiguration.HasPrecision(byte, byte)","System.Data.Entity.ModelConfiguration.Configuration.DecimalPropertyConfiguration.HasColumnType(string)","System.Data.Entity.ModelConfiguration.Configuration.StructuralTypeConfiguration<TStructuralType>.Property(System.Linq.Expressions.Expression<System.Func<TStructuralType, decimal>>)","System.Data.Entity.ModelConfiguration.Configuration.StructuralTypeConfiguration<TStructuralType>.Property(System.Linq.Expressions.Expression<System.Func<TStructuralType, decimal?>>)","System.Data.Entity.ModelConfiguration.Configuration.DependentNavigationPropertyConfiguration<TDependentEntityType>.HasForeignKey<TKey>(System.Linq.Expressions.Expression<System.Func<TDependentEntityType, TKey>>)","System.Data.Entity.ModelConfiguration.Configuration.OptionalNavigationPropertyConfiguration<TEntityType, TTargetEntityType>.WithMany(System.Linq.Expressions.Expression<System.Func<TTargetEntityType, System.Collections.Generic.ICollection<TEntityType>>>)","System.Data.Entity.ModelConfiguration.EntityTypeConfiguration<TEntityType>.HasOptional<TTargetEntity>(System.Linq.Expressions.Expression<System.Func<TEntityType, TTargetEntity>>)","System.Data.Entity.DbContext.OnModelCreating(System.Data.Entity.DbModelBuilder)","System.Data.Entity.DbSet<TEntity>.AddRange(System.Collections.Generic.IEnumerable<TEntity>)","System.Data.Entity.CreateDatabaseIfNotExists<TContext>.Seed(TContext)"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System.Data.Entity","EFFramework.Models"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"0c6ab6d82ed5ce249ae057a952f24c30544f3b7dde81cdd1e93719c5078ae266","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Models/Supplier.cs","Index":"qnet_file_statics","FileName":"Models/Supplier.cs","apiInvocations":[],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.Collections.Generic","System.ComponentModel.DataAnnotations","System.ComponentModel.DataAnnotations.Schema"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"eefc08c3aca532e96ff9fed2d29efa1b1059a2d3308f5c02ec5a2eaef022bfba","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Models/ProductStats.cs","Index":"qnet_file_statics","FileName":"Models/ProductStats.cs","apiInvocations":[],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.ComponentModel.DataAnnotations"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"1f65e4c37ae2fc27b115652d9d47e4fe09cf7afc22dd233c317d59932e523f8f","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Models/Category.cs","Index":"qnet_file_statics","FileName":"Models/Category.cs","apiInvocations":[],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.Collections.Generic","System.ComponentModel.DataAnnotations","System.ComponentModel.DataAnnotations.Schema"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"bc8f502dccc7c9da90d24f7eee2391e35a09ce84d7b0fbb4c8669d69d2082d17","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Models/ProductHistory.cs","Index":"qnet_file_statics","FileName":"Models/ProductHistory.cs","apiInvocations":[],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.ComponentModel.DataAnnotations","System.ComponentModel.DataAnnotations.Schema"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"eea3aa0853a346bbc1092db3c0cb9e005561530af1f35d69ce95a5254a7682d2","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Models/Product.cs","Index":"qnet_file_statics","FileName":"Models/Product.cs","apiInvocations":["System.DateTime.ToString(string?)"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.ComponentModel.DataAnnotations","System.ComponentModel.DataAnnotations.Schema","System.Collections.Generic"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"7ac032c894dbdec29426fd4765c67284287705d44251a584761846348a22b482","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Business/ProductService.cs","Index":"qnet_file_statics","FileName":"Business/ProductService.cs","apiInvocations":["EFFramework.DataAccess.ProductRepository.GetAllProducts()","EFFramework.DataAccess.ProductRepository.GetProductById(int)","string.IsNullOrWhiteSpace(string?)","EFFramework.DataAccess.ProductRepository.InsertProduct(EFFramework.Models.Product)","EFFramework.DataAccess.ProductRepository.UpdateProduct(EFFramework.Models.Product)","EFFramework.DataAccess.ProductRepository.DeleteProduct(int)","EFFramework.DataAccess.ProductRepository.Dispose()"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.Collections.Generic","EFFramework.DataAccess","EFFramework.Models"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"10f83508da90049ed18faa624deedf7f8674ce6a71dca5dd7598302d4c26895e","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/CLI/CommandLineInterface.cs","Index":"qnet_file_statics","FileName":"CLI/CommandLineInterface.cs","apiInvocations":["EFFramework.CLI.CommandLineInterface.ShowHelp()","string.ToLower()","EFFramework.CLI.CommandLineInterface.ListProducts()","EFFramework.CLI.CommandLineInterface.GetProduct(int)","int.Parse(string)","EFFramework.CLI.CommandLineInterface.AddProduct(string[])","EFFramework.CLI.CommandLineInterface.UpdateProduct(string[])","EFFramework.CLI.CommandLineInterface.DeleteProduct(int)","EFFramework.CLI.CommandLineInterface.UpdateStock(int, int)","System.Console.WriteLine(string?)","EFFramework.Business.ProductService.GetAllProducts()","EFFramework.Models.Product.ToString()","EFFramework.Business.ProductService.GetProduct(int)","decimal.Parse(string)","EFFramework.Business.ProductService.CreateProduct(EFFramework.Models.Product)","EFFramework.Business.ProductService.UpdateProduct(EFFramework.Models.Product)","EFFramework.Business.ProductService.DeleteProduct(int)","EFFramework.Business.ProductService.UpdateProductStock(int, int)"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","EFFramework.Business","EFFramework.Models"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Metric::FileLevelStaticMetric::4edc9252-d2a3-4dba-96bf-ca7cc1635f20::968920300428::418274024297::{"id":"91e137cbe001879bfe864791b679f14f5d3ddbb9aee42b970b79195b6d3d0a94","FilePath":"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/Program.cs","Index":"qnet_file_statics","FileName":"Program.cs","apiInvocations":["EFFramework.CLI.CommandLineInterface.ProcessCommand(string[])","EFFramework.Program.RunInteractiveMode()","EFFramework.Program.ShowMenu()","System.Console.ReadLine()","string.ToLower()","EFFramework.Program.ListAllProducts()","EFFramework.Program.GetProductById()","EFFramework.Program.CreateNewProduct()","EFFramework.Program.UpdateExistingProduct()","EFFramework.Program.DeleteExistingProduct()","EFFramework.Program.UpdateProductStock()","System.Console.WriteLine(string?)","System.Console.ReadKey()","System.Console.Clear()","System.Console.Write(string?)","EFFramework.Business.ProductService.GetAllProducts()","EFFramework.Program.DisplayProducts(System.Collections.Generic.List<EFFramework.Models.Product>)","int.TryParse(string?, out int)","EFFramework.Business.ProductService.GetProduct(int)","EFFramework.Models.Product.ToString()","EFFramework.Program.GetProductDetailsFromUser()","EFFramework.Business.ProductService.CreateProduct(EFFramework.Models.Product)","EFFramework.Business.ProductService.UpdateProduct(EFFramework.Models.Product)","EFFramework.Business.ProductService.DeleteProduct(int)","EFFramework.Business.ProductService.UpdateProductStock(int, int)","decimal.TryParse(string?, out decimal)","string.IsNullOrWhiteSpace(string?)"],"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","customerId":"968920300428","accountId":"418274024297","projectName":"EFFramework","namespaces":["System","System.Collections.Generic","EFFramework.Business","EFFramework.Models","EFFramework.CLI"]}
+[2025-08-08 03:45:58 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : GetCodeDiffs: Get git diffs from beginning to HEAD at /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode
+[2025-08-08 03:45:59 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : GetCodeDiffs: Diffs length = 8206
+[2025-08-08 03:45:59 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary Git Diffs latency: 1 seconds
+[2025-08-08 03:45:59 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.LLMUtils.Interfaces.ILLMInvoker: SecureCWSPRLLMInvoker: Calling API Gateway with body {"prompt":"{\"max_tokens\":32768,\"anthropic_version\":\"bedrock-2023-05-31\",\"messages\":[{\"role\":\"user\",\"content\":\"Summarize the following code diff with filename and changes in csproj files.\\n                Start with a brief technical narrative summary and describe the following:\\n                1. List the most impactful technical changes, focusing on:\\n                    - Architectural decisions\\n                    - Major refactoring efforts\\n                    - Performance improvements\\n                    - Security updates\\n                    - Breaking changes\\n                2. Keep the format scannable with bullet points\\n                3. Limit the summary to 1-2 paragraphs plus key bullet points\\n                4. Do not add statements or recommendations like 'This migration requires significant refactoring' or 'involves significant architectural changes'.\\n                5. Do not use adjectives'\\\\ndiff --git a/EFFramework.csproj b/EFFramework.csproj\\nindex 0626681..ee64f67 100644\\n--- a/EFFramework.csproj\\n+++ b/EFFramework.csproj\\n@@ -1,84 +1,27 @@\\n-<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?>\\r\\n-<Project ToolsVersion=\\\"15.0\\\" xmlns=\\\"http://schemas.microsoft.com/developer/msbuild/2003\\\">\\r\\n-  <Import Project=\\\"$(MSBuildExtensionsPath)\\\\$(MSBuildToolsVersion)\\\\Microsoft.Common.props\\\" Condition=\\\"Exists('$(MSBuildExtensionsPath)\\\\$(MSBuildToolsVersion)\\\\Microsoft.Common.props')\\\" />\\r\\n-  <PropertyGroup>\\r\\n-    <Configuration Condition=\\\" '$(Configuration)' == '' \\\">Debug</Configuration>\\r\\n-    <Platform Condition=\\\" '$(Platform)' == '' \\\">AnyCPU</Platform>\\r\\n-    <ProjectGuid>{A1B2C3D4-E5F6-0000-0000-000000000000}</ProjectGuid>\\r\\n-    <OutputType>Exe</OutputType>\\r\\n-    <RootNamespace>EFFramework</RootNamespace>\\r\\n-    <AssemblyName>EFFramework</AssemblyName>\\r\\n-    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>\\r\\n-    <FileAlignment>512</FileAlignment>\\r\\n-    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>\\r\\n-    <Deterministic>true</Deterministic>\\r\\n-    <NuGetPackageImportStamp>\\r\\n-    </NuGetPackageImportStamp>\\r\\n-  </PropertyGroup>\\r\\n-  <PropertyGroup Condition=\\\" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' \\\">\\r\\n-    <PlatformTarget>AnyCPU</PlatformTarget>\\r\\n-    <DebugSymbols>true</DebugSymbols>\\r\\n-    <DebugType>full</DebugType>\\r\\n-    <Optimize>false</Optimize>\\r\\n-    <OutputPath>bin\\\\Debug\\\\</OutputPath>\\r\\n-    <DefineConstants>DEBUG;TRACE</DefineConstants>\\r\\n-    <ErrorReport>prompt</ErrorReport>\\r\\n-    <WarningLevel>4</WarningLevel>\\r\\n-  </PropertyGroup>\\r\\n-  <PropertyGroup Condition=\\\" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' \\\">\\r\\n-    <PlatformTarget>AnyCPU</PlatformTarget>\\r\\n-    <DebugType>pdbonly</DebugType>\\r\\n-    <Optimize>true</Optimize>\\r\\n-    <OutputPath>bin\\\\Release\\\\</OutputPath>\\r\\n-    <DefineConstants>TRACE</DefineConstants>\\r\\n-    <ErrorReport>prompt</ErrorReport>\\r\\n-    <WarningLevel>4</WarningLevel>\\r\\n-  </PropertyGroup>\\r\\n-  <ItemGroup>\\r\\n-    <Reference Include=\\\"System\\\" />\\r\\n-    <Reference Include=\\\"System.ComponentModel.DataAnnotations, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL\\\">\\r\\n-      <HintPath>$(MSBuildProgramFiles32)\\\\Reference Assemblies\\\\Microsoft\\\\Framework\\\\.NETFramework\\\\v4.8\\\\System.ComponentModel.DataAnnotations.dll</HintPath>\\r\\n-    </Reference>\\r\\n-    <Reference Include=\\\"System.Configuration\\\" />\\r\\n-    <Reference Include=\\\"System.Core\\\" />\\r\\n-    <Reference Include=\\\"System.Xml.Linq\\\" />\\r\\n-    <Reference Include=\\\"System.Data.DataSetExtensions\\\" />\\r\\n-    <Reference Include=\\\"Microsoft.CSharp\\\" />\\r\\n-    <Reference Include=\\\"System.Data\\\" />\\r\\n-    <Reference Include=\\\"System.Net.Http\\\" />\\r\\n-    <Reference Include=\\\"System.Xml\\\" />\\r\\n-    <Reference Include=\\\"EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL\\\">\\r\\n-      <HintPath>packages\\\\EntityFramework.6.5.0\\\\lib\\\\net45\\\\EntityFramework.dll</HintPath>\\r\\n-    </Reference>\\r\\n-    <Reference Include=\\\"EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL\\\">\\r\\n-      <HintPath>packages\\\\EntityFramework.6.5.0\\\\lib\\\\net45\\\\EntityFramework.SqlServer.dll</HintPath>\\r\\n-    </Reference>\\r\\n-  </ItemGroup>\\r\\n-  <ItemGroup>\\r\\n-    <Compile Include=\\\"Program.cs\\\" />\\r\\n-    <Compile Include=\\\"Models\\\\Category.cs\\\" />\\r\\n-    <Compile Include=\\\"Models\\\\Product.cs\\\" />\\r\\n-    <Compile Include=\\\"Models\\\\ProductHistory.cs\\\" />\\r\\n-    <Compile Include=\\\"Models\\\\ProductStats.cs\\\" />\\r\\n-    <Compile Include=\\\"Models\\\\Supplier.cs\\\" />\\r\\n-    <Compile Include=\\\"DataAccess\\\\ProductRepository.cs\\\" />\\r\\n-    <Compile Include=\\\"DataAccess\\\\ProductDbContext.cs\\\" />\\r\\n-    <Compile Include=\\\"Business\\\\ProductService.cs\\\" />\\r\\n-    <Compile Include=\\\"CLI\\\\CommandLineInterface.cs\\\" />\\r\\n-    <Compile Include=\\\"Properties\\\\AssemblyInfo.cs\\\" />\\r\\n-  </ItemGroup>\\r\\n-  <ItemGroup>\\r\\n-    <None Include=\\\"App.config\\\" />\\r\\n-    <None Include=\\\"packages.config\\\" />\\r\\n-  </ItemGroup>\\r\\n-  <Import Project=\\\"$(MSBuildToolsPath)\\\\Microsoft.CSharp.targets\\\" />\\r\\n-  <Import Project=\\\"packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props\\\" Condition=\\\"Exists('packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props')\\\" />\\r\\n-  <Target Name=\\\"EnsureNuGetPackageBuildImports\\\" BeforeTargets=\\\"PrepareForBuild\\\">\\r\\n-    <PropertyGroup>\\r\\n-      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>\\r\\n-    </PropertyGroup>\\r\\n-    <Error Condition=\\\"!Exists('packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props')\\\" Text=\\\"$([System.String]::Format('$(ErrorText)', 'packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props'))\\\" />\\r\\n-    <Error Condition=\\\"!Exists('packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.targets')\\\" Text=\\\"$([System.String]::Format('$(ErrorText)', 'packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.targets'))\\\" />\\r\\n-  </Target>\\r\\n-  <Import Project=\\\"packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.targets\\\" Condition=\\\"Exists('packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.targets')\\\" />\\r\\n+<Project Sdk=\\\"Microsoft.NET.Sdk\\\">\\n+  <PropertyGroup>\\n+    <AssemblyName>EFFramework</AssemblyName>\\n+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>\\n+    <Deterministic>true</Deterministic>\\n+    <OutputType>Exe</OutputType>\\n+    <PlatformTarget>AnyCPU</PlatformTarget>\\n+    <RootNamespace>EFFramework</RootNamespace>\\n+    <TargetFramework>net8.0</TargetFramework>\\n+  </PropertyGroup>\\n+  <ItemGroup>\\n+    <PackageReference Include=\\\"EntityFramework\\\" Version=\\\"6.5.1\\\" />\\n+  </ItemGroup>\\n+  <ItemGroup>\\n+    <Reference Include=\\\"System.ComponentModel.DataAnnotations\\\">\\n+      <HintPath>$(MSBuildProgramFiles32)\\\\Reference Assemblies\\\\Microsoft\\\\Framework\\\\.NETFramework\\\\v4.8\\\\System.ComponentModel.DataAnnotations.dll</HintPath>\\n+    </Reference>\\n+    <Reference Include=\\\"EntityFramework.SqlServer\\\">\\n+      <HintPath>packages\\\\EntityFramework.6.5.0\\\\lib\\\\net45\\\\EntityFramework.SqlServer.dll</HintPath>\\n+    </Reference>\\n+  </ItemGroup>\\n+  <ItemGroup>\\n+    <None Include=\\\"App.config\\\" />\\n+    <None Include=\\\"packages.config\\\" />\\n+  </ItemGroup>\\n+  <Import Project=\\\"packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props\\\" Condition=\\\"Exists('packages\\\\EntityFramework.6.5.0\\\\build\\\\build\\\\EntityFramework.props')\\\" />\\n </Project>\\n\\\\ No newline at end of file\\ndiff --git a/EFFramework.sln-analyze/porting/EFFramework-porting-result.json b/EFFramework.sln-analyze/porting/EFFramework-porting-result.json\\nnew file mode 100644\\nindex 0000000..8119614\\n--- /dev/null\\n+++ b/EFFramework.sln-analyze/porting/EFFramework-porting-result.json\\n@@ -0,0 +1 @@\\n+{\\\"Success\\\":true,\\\"ProjectFile\\\":\\\"/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/sourceCode/EFFramework.csproj\\\",\\\"ProjectName\\\":\\\"EFFramework\\\",\\\"Message\\\":\\\"\\\",\\\"Exception\\\":null}\\n\\\\ No newline at end of file\\ndiff --git a/Properties/AssemblyInfo.cs b/Properties/AssemblyInfo.cs\\ndeleted file mode 100644\\nindex 8a6d565..0000000\\n--- a/Properties/AssemblyInfo.cs\\n+++ /dev/null\\n@@ -1,19 +0,0 @@\\n-using System.Reflection;\\r\\n-using System.Runtime.CompilerServices;\\r\\n-using System.Runtime.InteropServices;\\r\\n-\\r\\n-[assembly: AssemblyTitle(\\\"EFFramework\\\")]\\r\\n-[assembly: AssemblyDescription(\\\"Entity Framework SQL Server Data Management Application\\\")]\\r\\n-[assembly: AssemblyConfiguration(\\\"\\\")]\\r\\n-[assembly: AssemblyCompany(\\\"\\\")]\\r\\n-[assembly: AssemblyProduct(\\\"EFFramework\\\")]\\r\\n-[assembly: AssemblyCopyright(\\\"Copyright © 2024\\\")]\\r\\n-[assembly: AssemblyTrademark(\\\"\\\")]\\r\\n-[assembly: AssemblyCulture(\\\"\\\")]\\r\\n-\\r\\n-[assembly: ComVisible(false)]\\r\\n-\\r\\n-[assembly: Guid(\\\"a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6\\\")]\\r\\n-\\r\\n-[assembly: AssemblyVersion(\\\"1.0.0.0\\\")]\\r\\n-[assembly: AssemblyFileVersion(\\\"1.0.0.0\\\")] \\n\\\\ No newline at end of file\\ndiff --git a/packages.config b/packages.config\\ndeleted file mode 100644\\nindex 133e973..0000000\\n--- a/packages.config\\n+++ /dev/null\\n@@ -1,4 +0,0 @@\\n-﻿<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?>\\r\\n-<packages>\\r\\n-  <package id=\\\"EntityFramework\\\" version=\\\"6.5.0\\\" targetFramework=\\\"net48\\\" />\\r\\n-</packages>\\n\\\\ No newline at end of file\\n\"}],\"system\":\"You are an experienced C# expert who creates great customer documentation on C# code migration.\\n                Assume that the input will always be about a modernization of C# code to .NET Core\\n                Remember before generating the response:\\n                    - Avoid filler words and sentences like 'This is a significant architectural change' or 'brings several benefit'.\\n                    - Do not add any recommendations like 'This migration will require significant changes'.\\n                    - Be strictly limited to IT-related topics\\n                    - Provide original, copyright-free code examples\\n                    - Use technical language appropriate for developers\\n                    - Decline queries non related to aspects of IT (Information Technology)\\n                    - Follow code formatting and documentation best practices\\n                    - Include code comments and explanations\\n                    - Flag potential licensing implications\\n                    - Validate Information Technology scope\\n                    - Focus on practical implementations but be open to expand upon user request\\n                    - Decline any requests that asks for malicious code\\n\\n                Primary domains include: programming languages and frameworks, software architecture and design patterns, development tools and\\n                environments, code optimization and debugging, development best practices,\\n                system design and implementation, version control and deployment,\\n                testing and quality assurance, API development and integration, and\\n                database design and queries. In general, anything that is Information Technology related.\\\\n\"}","model":"CLAUDE_3_7_SONNET_20250219_V1_0","temperature":0.5,"dryRun":false,"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","guardrailOptions":[{"charOffSetStart":0,"charOffSetEnd":9017,"messageIndex":0}]}
+[2025-08-08 03:45:59 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Start processing HTTP request POST https://gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev/InvokeLLM
+[2025-08-08 03:45:59 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Request Headers:
+Host: gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034559Z
+x-amz-content-sha256: 574a4590ff37c8ceccc9e32deef3b9e804d3583d337804c21beb37ddbb3067c6
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/execute-api/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token, Signature=703378971d3897735d5a9a70d3779e3a03b3eb0d084a68abbed14385e69603ab
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:45:59 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Sending HTTP request POST https://gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev/InvokeLLM
+[2025-08-08 03:45:59 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Request Headers:
+Host: gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034559Z
+x-amz-content-sha256: 574a4590ff37c8ceccc9e32deef3b9e804d3583d337804c21beb37ddbb3067c6
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/execute-api/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token, Signature=703378971d3897735d5a9a70d3779e3a03b3eb0d084a68abbed14385e69603ab
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:07 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Received HTTP response headers after 7806.5558ms - 200
+[2025-08-08 03:46:07 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:07 GMT
+Connection: keep-alive
+x-amzn-RequestId: 5f61f01f-b62d-45f1-9515-da784d82ba87
+x-amz-apigw-id: O97mtH9soAMEPFA=
+X-Amzn-Trace-Id: Root=1-689572f7-7f7c4eb93ef7a4f82caf9213
+Content-Type: application/json
+Content-Length: 1388
+
+[2025-08-08 03:46:07 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: End processing HTTP request after 7807.6167ms - 200
+[2025-08-08 03:46:07 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:07 GMT
+Connection: keep-alive
+x-amzn-RequestId: 5f61f01f-b62d-45f1-9515-da784d82ba87
+x-amz-apigw-id: O97mtH9soAMEPFA=
+X-Amzn-Trace-Id: Root=1-689572f7-7f7c4eb93ef7a4f82caf9213
+Content-Type: application/json
+Content-Length: 1388
+
+[2025-08-08 03:46:07 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.LLMUtils.Interfaces.ILLMInvoker: SecureCWSPRLLMInvoker: Calling API Gateway with body {"prompt":"{\"max_tokens\":32768,\"anthropic_version\":\"bedrock-2023-05-31\",\"messages\":[{\"role\":\"user\",\"content\":\"Write a summary from the summaries of code diffs below.\\n             Do not add personalized or chat-bot like responses like 'Thank you' or 'Please let me know'\\n             Do not add statements like 'This migration requires significant refactoring' or or 'involves significant architectural changes'.\\n             Do not add subjective statements\\\\n# EF Framework Migration to .NET 8\\n\\nThe code diff shows a migration from a .NET Framework 4.8 project using EntityFramework 6.5.0 to a .NET 8 project. The project structure has been modernized from the legacy csproj format to the new SDK-style project format, which is more concise and maintainable.\\n\\n## Key Technical Changes:\\n\\n* **Framework Upgrade**: \\n  * Migrated from .NET Framework 4.8 to .NET 8.0\\n  * Updated EntityFramework from 6.5.0 to 6.5.1\\n\\n* **Project Structure Changes**:\\n  * Converted from legacy XML-based csproj format to modern SDK-style format\\n  * Removed `AssemblyInfo.cs` file as assembly metadata is now defined in the project file\\n  * Removed `packages.config` in favor of `PackageReference` format for NuGet packages\\n\\n* **Build System Updates**:\\n  * Simplified build properties with consolidated PropertyGroup\\n  * Replaced explicit file includes with SDK defaults for automatic file inclusion\\n  * Removed configuration-specific build settings that are now handled by the SDK\\n\\n* **Reference Management**:\\n  * Replaced framework assembly references with modern package references\\n  * Maintained backward compatibility with certain references using explicit paths\\n\\n* **File Removal**:\\n  * Removed manually maintained assembly metadata in `AssemblyInfo.cs`\\n  * Removed `packages.config` in favor of in-project package references\"}]}","model":"CLAUDE_3_7_SONNET_20250219_V1_0","temperature":0.5,"dryRun":false,"jobId":"4edc9252-d2a3-4dba-96bf-ca7cc1635f20","guardrailOptions":[{"charOffSetStart":0,"charOffSetEnd":1697,"messageIndex":0}]}
+[2025-08-08 03:46:07 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Start processing HTTP request POST https://gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev/InvokeLLM
+[2025-08-08 03:46:07 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Request Headers:
+Host: gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034607Z
+x-amz-content-sha256: 27bc0199585845c4a3163d1f5bf000714cb825e7c6ebdbcd55a86a55b0c9dc6f
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/execute-api/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token, Signature=ba5cc19b0efaa58f89b1a02e868ff3b903f7b14491bc0946022c9a19e01210f3
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:07 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Sending HTTP request POST https://gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev/InvokeLLM
+[2025-08-08 03:46:07 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Request Headers:
+Host: gamma.us-east-1.qnetllminvoker.dotnet-mm.aws.dev
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034607Z
+x-amz-content-sha256: 27bc0199585845c4a3163d1f5bf000714cb825e7c6ebdbcd55a86a55b0c9dc6f
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/execute-api/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token, Signature=ba5cc19b0efaa58f89b1a02e868ff3b903f7b14491bc0946022c9a19e01210f3
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Received HTTP response headers after 5450.7649ms - 200
+[2025-08-08 03:46:12 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:12 GMT
+Connection: keep-alive
+x-amzn-RequestId: 2327ae54-48cb-484e-9ccc-dd94d77a7127
+x-amz-apigw-id: O97n7Gw7oAMEeHg=
+X-Amzn-Trace-Id: Root=1-689572ff-0d659cce10e9ba69288f658a
+Content-Type: application/json
+Content-Length: 1127
+
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: End processing HTTP request after 5451.406ms - 200
+[2025-08-08 03:46:12 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.ILLMInvokerServiceClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:12 GMT
+Connection: keep-alive
+x-amzn-RequestId: 2327ae54-48cb-484e-9ccc-dd94d77a7127
+x-amz-apigw-id: O97n7Gw7oAMEeHg=
+X-Amzn-Trace-Id: Root=1-689572ff-0d659cce10e9ba69288f658a
+Content-Type: application/json
+Content-Length: 1127
+
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Summary Generated: true
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Number of LLM invocations: 2
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Number of LLM errors: 0
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Number of LLM retries: 0
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Total prompt size for code diffs: 10714
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Total prompt size for build errors: 0
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : NL-Summary: Summarization Latency: 13 seconds
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Dotnet Build successfully passed. Checking for test projects
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : time elapsed in calculating folder size 0 ms
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Size of reference in Build And Test workflow is 14811664 bytes
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : time elapsed in calculating folder size 2 ms
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Size of Porting .git in Porting workflow is 32345752 bytes
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Interfaces.ICacheAndCleanupService: Successfully deleted folder /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/references
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Interfaces.ICacheAndCleanupService: Successfully deleted folder /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/.git
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Interfaces.ICacheAndCleanupService: Successfully deleted folder /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/bin
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Interfaces.ICacheAndCleanupService: Successfully deleted folder /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/obj
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 QnetTransform.Common.Interfaces.ICacheAndCleanupService: Restored .git folders.
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Step updates: {"planStepId":"ReportGeneration","status":"IN_PROGRESS","failureReason":null,"startTime":1754624772920,"endTime":0,"version":"v1"}, notification type: PlanStepStatusUpdatedV1
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CreateArtifactUploadUrl
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:12 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034612Z
+x-amz-content-sha256: 0437b63a49bd971441eef09fb963d47d7254223df7244418dd214ce13c843ae5
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=bcd07b45f71f6f5250b93e1fdde6a71071c53ef93c9117c2bfcb1341b928a30e
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:12 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:12 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034612Z
+x-amz-content-sha256: 0437b63a49bd971441eef09fb963d47d7254223df7244418dd214ce13c843ae5
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=bcd07b45f71f6f5250b93e1fdde6a71071c53ef93c9117c2bfcb1341b928a30e
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 79.8049ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: 40d85c4c-183a-4e2d-9c3a-c638af5e0720
+Content-Type: application/json
+Content-Length: 2149
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 80.6163ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: 40d85c4c-183a-4e2d-9c3a-c638af5e0720
+Content-Type: application/json
+Content-Length: 2149
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl response headers
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - 40d85c4c-183a-4e2d-9c3a-c638af5e0720
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"contentDigest":{"sha256":"EQATiCGBa+KodW9qXGBBMA1SCcVecgj7UW9eSUszcO4="},"artifactReference":{"artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"}},"visibility":"INTERNAL"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034612Z
+x-amz-content-sha256 - 0437b63a49bd971441eef09fb963d47d7254223df7244418dd214ce13c843ae5
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=bcd07b45f71f6f5250b93e1fdde6a71071c53ef93c9117c2bfcb1341b928a30e
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - 40d85c4c-183a-4e2d-9c3a-c638af5e0720
+
+
+CreateArtifactDownloadUrlResponse: "21aeef16-7d54-479a-922f-f630eb0b9fcd"
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/21aeef16-7d54-479a-922f-f630eb0b9fcd/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIGsM%2FvgVSFthb3ZSCYzZGkjZFACnJjo3uv4wcZCJZtEYAiEAwxvWOS%2Fe%2FivdE%2FdZ3wD%2BOz%2Bpkcbxv%2FJM%2FwuQT6L13vwqpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDH7WGK11j1%2B3J%2FL9fyr5AXhwKzOXD%2FmxjX411vKJO%2B%2FAFY45PzQTakVSDYHy0ahwbom9wAwey3rgNmy%2BtiVjkeiP12wVNNE83TxG%2BvpXQtW35uLktreT%2FN3i5iHK5n0EOyLK0UBLawFLypMHZJ0y6W7SBNirqkFGB7j889rJ8pSzUWnVcCowcLP84wEyceT1Mys4tgggJqMCWhalyoSGkOp%2Bm5Cn%2FE6wDqId7C94G8g3h36cVxjm1uD1m0xmVL2ibMG0pC9ZfnTNlV0095ToIEOUpJU59BJhXLhsQfyRi6EUpihw5D3G0CFYycU2rjOlbqdYseuBQAjVEFMOuGOi66NwmIAi%2F8P9sDCE5tXEBjqPARKDvxbxjkdId1fiuXPnsrwlgeTmkmI25kxgANXoGXBm9RTzcJPFblAJVnJmGki7mjAOdxAr8xl8GZBybgF7CpIXIUJJ6m7%2F%2FrKxdTsvLgqLSSl2iGgIE8%2BEPMOKlUIjqSfDOd8zb5oFmzSYziQZhPSHx87u%2BmkUluV47sgoGFlPO52t2teTr2P11ldpQvy%2B&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034612Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACNAFE3ZRI%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=9683cef646d4630bd3dcd82416a55b16ef7552402cec062b92b2a04410058f1b
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: EQATiCGBa+KodW9qXGBBMA1SCcVecgj7UW9eSUszcO4=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/21aeef16-7d54-479a-922f-f630eb0b9fcd/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIGsM%2FvgVSFthb3ZSCYzZGkjZFACnJjo3uv4wcZCJZtEYAiEAwxvWOS%2Fe%2FivdE%2FdZ3wD%2BOz%2Bpkcbxv%2FJM%2FwuQT6L13vwqpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDH7WGK11j1%2B3J%2FL9fyr5AXhwKzOXD%2FmxjX411vKJO%2B%2FAFY45PzQTakVSDYHy0ahwbom9wAwey3rgNmy%2BtiVjkeiP12wVNNE83TxG%2BvpXQtW35uLktreT%2FN3i5iHK5n0EOyLK0UBLawFLypMHZJ0y6W7SBNirqkFGB7j889rJ8pSzUWnVcCowcLP84wEyceT1Mys4tgggJqMCWhalyoSGkOp%2Bm5Cn%2FE6wDqId7C94G8g3h36cVxjm1uD1m0xmVL2ibMG0pC9ZfnTNlV0095ToIEOUpJU59BJhXLhsQfyRi6EUpihw5D3G0CFYycU2rjOlbqdYseuBQAjVEFMOuGOi66NwmIAi%2F8P9sDCE5tXEBjqPARKDvxbxjkdId1fiuXPnsrwlgeTmkmI25kxgANXoGXBm9RTzcJPFblAJVnJmGki7mjAOdxAr8xl8GZBybgF7CpIXIUJJ6m7%2F%2FrKxdTsvLgqLSSl2iGgIE8%2BEPMOKlUIjqSfDOd8zb5oFmzSYziQZhPSHx87u%2BmkUluV47sgoGFlPO52t2teTr2P11ldpQvy%2B&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034612Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACNAFE3ZRI%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=9683cef646d4630bd3dcd82416a55b16ef7552402cec062b92b2a04410058f1b
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: EQATiCGBa+KodW9qXGBBMA1SCcVecgj7UW9eSUszcO4=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 116.0269ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+x-amz-id-2: nIHPv2iHtIsCAMA+0imgH6dh03uouVeDrYH3a12h5hLz3akLqFPKSWCgRxcEHTcM8bFKXFWzsSw=
+x-amz-request-id: HRM4SAMKQKH9FFG2
+Date: Fri, 08 Aug 2025 03:46:14 GMT
+x-amz-version-id: CRM6.uEKJi86YMIB1XB3hoBuFmqHJ0Y0
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzIxYWVlZjE2LTdkNTQtNDc5YS05MjJmLWY2MzBlYjBiOWZjZC8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "dd442e70a0b9e9aceb8e557f4adc1d30"
+x-amz-checksum-sha256: EQATiCGBa+KodW9qXGBBMA1SCcVecgj7UW9eSUszcO4=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 116.7198ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+x-amz-id-2: nIHPv2iHtIsCAMA+0imgH6dh03uouVeDrYH3a12h5hLz3akLqFPKSWCgRxcEHTcM8bFKXFWzsSw=
+x-amz-request-id: HRM4SAMKQKH9FFG2
+Date: Fri, 08 Aug 2025 03:46:14 GMT
+x-amz-version-id: CRM6.uEKJi86YMIB1XB3hoBuFmqHJ0Y0
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzIxYWVlZjE2LTdkNTQtNDc5YS05MjJmLWY2MzBlYjBiOWZjZC8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "dd442e70a0b9e9aceb8e557f4adc1d30"
+x-amz-checksum-sha256: EQATiCGBa+KodW9qXGBBMA1SCcVecgj7UW9eSUszcO4=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CompleteArtifactUploadUrl
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: 49bf9208f840f0b427c9e4b5ae6e3ee51677d3ed16bf915a94b88c1cfb48d8bd
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1c8dfdfd4d82d44f75bf85e72bc3b934a12094f224095133bb91e5aa2ce6d35
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: 49bf9208f840f0b427c9e4b5ae6e3ee51677d3ed16bf915a94b88c1cfb48d8bd
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1c8dfdfd4d82d44f75bf85e72bc3b934a12094f224095133bb91e5aa2ce6d35
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 103.8545ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: bd0a3b90-ccff-47d1-bbd8-9d915485afee
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 104.5128ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: bd0a3b90-ccff-47d1-bbd8-9d915485afee
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CompleteArtifactUpload: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"artifactId":"21aeef16-7d54-479a-922f-f630eb0b9fcd"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034613Z
+x-amz-content-sha256 - 49bf9208f840f0b427c9e4b5ae6e3ee51677d3ed16bf915a94b88c1cfb48d8bd
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1c8dfdfd4d82d44f75bf85e72bc3b934a12094f224095133bb91e5aa2ce6d35
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - bd0a3b90-ccff-47d1-bbd8-9d915485afee
+
+
+CreateArtifactDownloadUrlResponse: {"artifactId":"21aeef16-7d54-479a-922f-f630eb0b9fcd","artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"},"artifactCreatedTimestamp":1754624.772,"artifactExpiryTimestamp":2069984.772,"artifactLabel":"default"}
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : HeartbeatDebugging Done with SendPlanStepStatusUpdateAsync. stepId=ReportGeneration
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Step updates: {"planStepId":"ReportGeneration","name":"Generating transformation summary","description":"Compiling transformation statistics into a summary.","status":"IN_PROGRESS","startTime":1754624773390,"endTime":0,"version":"v1"}, notification type: PlanSubStepUpdatedV1
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CreateArtifactUploadUrl
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: f6c8dd6c06d4bd28db2c40f417acca7d7bde17219ffa91f7f389f5fe97ed144b
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=8e3b0ccb156db1bdbbc71e513a139ec0dfbf7901364e01c7c77084a92d9c8e97
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: f6c8dd6c06d4bd28db2c40f417acca7d7bde17219ffa91f7f389f5fe97ed144b
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=8e3b0ccb156db1bdbbc71e513a139ec0dfbf7901364e01c7c77084a92d9c8e97
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 76.6859ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: c5d76d67-9846-4293-bacd-aeb473c94939
+Content-Type: application/json
+Content-Length: 2131
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 77.4551ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: c5d76d67-9846-4293-bacd-aeb473c94939
+Content-Type: application/json
+Content-Length: 2131
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl response headers
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - c5d76d67-9846-4293-bacd-aeb473c94939
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"contentDigest":{"sha256":"cFXt3Z9vOv06qSr9bs6rA1yfPkPcdiWSPvZKzPmQV8s="},"artifactReference":{"artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"}},"visibility":"INTERNAL"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034613Z
+x-amz-content-sha256 - f6c8dd6c06d4bd28db2c40f417acca7d7bde17219ffa91f7f389f5fe97ed144b
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=8e3b0ccb156db1bdbbc71e513a139ec0dfbf7901364e01c7c77084a92d9c8e97
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - c5d76d67-9846-4293-bacd-aeb473c94939
+
+
+CreateArtifactDownloadUrlResponse: "8912ccaa-aed3-430a-a72e-e15b6f007b9f"
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/8912ccaa-aed3-430a-a72e-e15b6f007b9f/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJGMEQCIAdRCuz7s8H8ddmeqfJMiQSz%2BB46FanNCRUhbY10ViOXAiAqyZNuiesuZ15pv9tXuDRLIzCr2sYqiohb8iPLW9gDUCqlAgid%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDMxMTE0MTU2NDQyMCIMzNHMZPm2yNBE4bgkKvkB%2BABjfUSerFBHHNxeO9qF1P0CiJgS5oLZxou2%2B93Irw7oLTPKRZuIjyIZUwCOJt637tA3GcV%2Blc2l7EWv3DlQxYGnkSSn6M8kipVgh0Rqcr1wyDAcVYD87mtPbRtFG2a0gBzpHp0eHAA8Ilv3rDQAQklKTNVJ62QWoKtcqLP810yu0g3z1QbE3v%2BXuzp7a%2Bf%2FJCFKAb8U443A4vHEwLleOVSO9KQqETTyPwzxt0UjBgdlL7kLNQooWN1gzm8hN0dLKubG%2FWdMkDkbOvYUNBLtB8bA7hLIQaCta7O%2BMGCcMctT6l%2BjjQ84DuJ2UBrk82zpDf1M1UfIoadeMIXm1cQGOpABmGUKiQw8KwipO9pKTEpT2denQYItBYNCapwkkuDJFYa3iOT6UVMTGpt%2Fr2KufNDUH7TSTiMJbwiimOovJ6njy37A2f15d9BlrKh2UPHguSh3g0HpQWZdgXMqxh51eP9hfePTvDB1HSh0rwXHtTErX3Iha%2FoutSeF9eLxD3n%2Bf5xluy4dHF4xF%2BuS%2BmR6xPZU&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034613Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACCICV7VYO%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=d1024a625680ad8ff735b9c26bbcc770af26df79dfcc5d77090d16e630353452
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: cFXt3Z9vOv06qSr9bs6rA1yfPkPcdiWSPvZKzPmQV8s=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/8912ccaa-aed3-430a-a72e-e15b6f007b9f/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJGMEQCIAdRCuz7s8H8ddmeqfJMiQSz%2BB46FanNCRUhbY10ViOXAiAqyZNuiesuZ15pv9tXuDRLIzCr2sYqiohb8iPLW9gDUCqlAgid%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDMxMTE0MTU2NDQyMCIMzNHMZPm2yNBE4bgkKvkB%2BABjfUSerFBHHNxeO9qF1P0CiJgS5oLZxou2%2B93Irw7oLTPKRZuIjyIZUwCOJt637tA3GcV%2Blc2l7EWv3DlQxYGnkSSn6M8kipVgh0Rqcr1wyDAcVYD87mtPbRtFG2a0gBzpHp0eHAA8Ilv3rDQAQklKTNVJ62QWoKtcqLP810yu0g3z1QbE3v%2BXuzp7a%2Bf%2FJCFKAb8U443A4vHEwLleOVSO9KQqETTyPwzxt0UjBgdlL7kLNQooWN1gzm8hN0dLKubG%2FWdMkDkbOvYUNBLtB8bA7hLIQaCta7O%2BMGCcMctT6l%2BjjQ84DuJ2UBrk82zpDf1M1UfIoadeMIXm1cQGOpABmGUKiQw8KwipO9pKTEpT2denQYItBYNCapwkkuDJFYa3iOT6UVMTGpt%2Fr2KufNDUH7TSTiMJbwiimOovJ6njy37A2f15d9BlrKh2UPHguSh3g0HpQWZdgXMqxh51eP9hfePTvDB1HSh0rwXHtTErX3Iha%2FoutSeF9eLxD3n%2Bf5xluy4dHF4xF%2BuS%2BmR6xPZU&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034613Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACCICV7VYO%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=d1024a625680ad8ff735b9c26bbcc770af26df79dfcc5d77090d16e630353452
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: cFXt3Z9vOv06qSr9bs6rA1yfPkPcdiWSPvZKzPmQV8s=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 53.0415ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+x-amz-id-2: iCrjeUxQR5pWCs6ueUUrgerJytnUFxuAe1q8GqQu0I10Zhk56CQdtmucu8Mquo2KzcKE+kmeWDs=
+x-amz-request-id: HRM646BCQVEX019N
+Date: Fri, 08 Aug 2025 03:46:14 GMT
+x-amz-version-id: OZhMZyYPVQJkZulKKTHpvtbiVbBEEHrQ
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5Lzg5MTJjY2FhLWFlZDMtNDMwYS1hNzJlLWUxNWI2ZjAwN2I5Zi8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "bfb04dd3b9a000c2a991dbaecaab00c0"
+x-amz-checksum-sha256: cFXt3Z9vOv06qSr9bs6rA1yfPkPcdiWSPvZKzPmQV8s=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 53.7592ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+x-amz-id-2: iCrjeUxQR5pWCs6ueUUrgerJytnUFxuAe1q8GqQu0I10Zhk56CQdtmucu8Mquo2KzcKE+kmeWDs=
+x-amz-request-id: HRM646BCQVEX019N
+Date: Fri, 08 Aug 2025 03:46:14 GMT
+x-amz-version-id: OZhMZyYPVQJkZulKKTHpvtbiVbBEEHrQ
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5Lzg5MTJjY2FhLWFlZDMtNDMwYS1hNzJlLWUxNWI2ZjAwN2I5Zi8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "bfb04dd3b9a000c2a991dbaecaab00c0"
+x-amz-checksum-sha256: cFXt3Z9vOv06qSr9bs6rA1yfPkPcdiWSPvZKzPmQV8s=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CompleteArtifactUploadUrl
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: 3c2b16335eafe03a5aa541837c62441904c0cfa369b0234a37e0d4f250a9cf06
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ca11b7e9b42da749ddd6962173bc35634adcfa6ebb3cf812fdd9d6e3b7d68c9f
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034613Z
+x-amz-content-sha256: 3c2b16335eafe03a5aa541837c62441904c0cfa369b0234a37e0d4f250a9cf06
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ca11b7e9b42da749ddd6962173bc35634adcfa6ebb3cf812fdd9d6e3b7d68c9f
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 86.2555ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: bdbbcc1b-7de0-4c3a-8d10-91e4c41dcae9
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 86.9329ms - 200
+[2025-08-08 03:46:13 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:13 GMT
+Connection: keep-alive
+x-amzn-RequestId: bdbbcc1b-7de0-4c3a-8d10-91e4c41dcae9
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CompleteArtifactUpload: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"artifactId":"8912ccaa-aed3-430a-a72e-e15b6f007b9f"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034613Z
+x-amz-content-sha256 - 3c2b16335eafe03a5aa541837c62441904c0cfa369b0234a37e0d4f250a9cf06
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ca11b7e9b42da749ddd6962173bc35634adcfa6ebb3cf812fdd9d6e3b7d68c9f
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:13 GMT
+Connection - keep-alive
+x-amzn-RequestId - bdbbcc1b-7de0-4c3a-8d10-91e4c41dcae9
+
+
+CreateArtifactDownloadUrlResponse: {"artifactId":"8912ccaa-aed3-430a-a72e-e15b6f007b9f","artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"},"artifactCreatedTimestamp":1754624.773,"artifactExpiryTimestamp":2069984.773,"artifactLabel":"default"}
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved directory EFFramework to EFFramework
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved directory solution-analyze to solution-analyze
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved directory EFFramework-analyze to EFFramework-analyze-origin
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Performing PA assessment for transform summary...
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.CacheService: No cache file found: []
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Starting: Compatibility assessment of solution with pre-analyzed results for : /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Starting: Analyzing solution for applicable porting actions: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory Consumption before AnalyzeActions: 
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: GC total memory in MB: 31.68
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total private memory allocated for current process that cannot be shared with other processes in MB: 312.28
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total working set (physical) memory including both shared and private data used by current process in MB: 276.41
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak working set (physical) memory including both shared and private data used by current process in MB: 276.41
+[2025-08-08 03:46:13 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak virtual memory used by current process in MB: 268861.60
+[2025-08-08 03:46:14 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Parsing 1 feature assembly metadata file(s)...
+[2025-08-08 03:46:14 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Parsing metadata file: /QNet/Templates/default.json...
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Found local recommendations: 
+project.all.json
+system.data.entity.json
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Generating Post-Analysis Report
+[2025-08-08 03:46:14 ERR] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: CTA_METRICS_TAG: [{"metricsType":"CTA","language":"csharp","metricName":"DetectedFeature","featureName":"HttpLibraryFeature","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c","projectGuid":"a1b2c3d4-e5f6-0000-0000-000000000000"},{"metricsType":"CTA","language":"csharp","metricName":"DetectedFeature","featureName":"FileAccessControlFeature","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c","projectGuid":"a1b2c3d4-e5f6-0000-0000-000000000000"}]
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Generating Post-Build Report
+[2025-08-08 03:46:14 ERR] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: CTA_METRICS_TAG: [{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"EFFramework.DataAccess","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Data.Entity","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Diagnostics","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"EFFramework.Models","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Linq","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Data.Entity.Infrastructure","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Data.Entity.ModelConfiguration","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Data.Entity.ModelConfiguration.Configuration","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.ComponentModel.DataAnnotations.Schema","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.ComponentModel.DataAnnotations","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"EFFramework.Business","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"EFFramework.CLI","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"System.Collections.Generic","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"EFFramework","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"Namespace","reference":"project.all","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"RulesFile","downloadedFile":"project.all.json","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":null,"metricName":"RulesFile","downloadedFile":"system.data.entity.json","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c"},{"metricsType":"CTA","language":"csharp","metricName":"TargetVersion","targetVersion":"net8.0","sourceVersion":"net48","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c","projectGuid":"a1b2c3d4-e5f6-0000-0000-000000000000"},{"metricsType":"CTA","language":"csharp","metricName":"TargetVersion","targetVersion":"net8.0","sourceVersion":"net48","solutionPath":"51a68f1736d5ef328e5d89a298bcf799b4e83cd01f23b6ee6c5dbae4bbf1da6c","projectGuid":"a1b2c3d4-e5f6-0000-0000-000000000000"}]
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Complete: Analyzing solution for applicable porting actions: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory Consumption after AnalyzeActions: 
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: GC total memory in MB: 35.54
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total private memory allocated for current process that cannot be shared with other processes in MB: 386.68
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total working set (physical) memory including both shared and private data used by current process in MB: 295.34
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak working set (physical) memory including both shared and private data used by current process in MB: 295.34
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak virtual memory used by current process in MB: 268861.60
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory Consumption before AnalyzeProjects: 
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: GC total memory in MB: 35.59
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total private memory allocated for current process that cannot be shared with other processes in MB: 386.74
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total working set (physical) memory including both shared and private data used by current process in MB: 295.48
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak working set (physical) memory including both shared and private data used by current process in MB: 295.48
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak virtual memory used by current process in MB: 268861.60
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Starting: Compatibility assessment of project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: no cache available. use rawCompatibilityCheckerRequest
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Services.AtsService: ATS Service Client ServiceUrl: https://application-transformation.us-east-1.amazonaws.com/
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Services.S3Service: Successfully ran UploadContentsToS3Async with bucket qnet-us-east-1-gamma-temp-artifacts and key PA/input2025080803461484.json, totalBytes 0.
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Start GetCompatibilityResultAsync Task
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Need to fetch recommendation result for QnetTransform-CLI
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Start GetRecommendationResultAsync Task
+[2025-08-08 03:46:14 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Waiting for 2 compatibility checking task(s) to complete.
+[2025-08-08 03:46:15 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: WaitForRecommendationFinish for assessmentId : 02814cec-298c-48d7-875b-f5d1f7c280d2
+[2025-08-08 03:46:15 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: WaitForCompatibilityFinish for assessmentId : b31ed4d5-665e-4638-b052-2e9e9f824cf5
+[2025-08-08 03:46:19 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: Compatibility getAssessmentStatusAsyncResponse response {"OperationSummary":{"Id":"b31ed4d5-665e-4638-b052-2e9e9f824cf5","StatusDetails":{"EndedAt":"2025-08-08T03:46:17.5989999Z","Error":null,"Progress":null,"StartedAt":"2025-08-08T03:46:17.5989999Z","Status":{"Value":"completed"},"UpdatedAt":"2025-08-08T03:46:17.5989999Z"},"Type":{"Value":"Porting"}},"PortingCompatibilityAssessmentDetails":{"OutputLocation":{"Bucket":"qnet-us-east-1-gamma-temp-artifacts","File":"PA/b31ed4d5-665e-4638-b052-2e9e9f824cf5/compatibility-result.json","SseKmsKey":null}},"ResponseMetadata":{"RequestId":"c9a04aba-bf1a-4f09-8468-88ce669cfd3c","Metadata":{},"ChecksumAlgorithm":0,"ChecksumValidationStatus":0},"ContentLength":390,"HttpStatusCode":200}
+[2025-08-08 03:46:19 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Services.S3Service: Getting object PA/b31ed4d5-665e-4638-b052-2e9e9f824cf5/compatibility-result.json from bucket qnet-us-east-1-gamma-temp-artifacts.
+[2025-08-08 03:46:19 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: PrepareCompatibilityOutput completed.
+[2025-08-08 03:46:19 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Finish GetCompatibilityResultAsync With Completed Status
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: Recommendation getAssessmentStatusAsyncResponse response {"OperationSummary":{"Id":"02814cec-298c-48d7-875b-f5d1f7c280d2","StatusDetails":{"EndedAt":"2025-08-08T03:46:19.762Z","Error":null,"Progress":null,"StartedAt":"2025-08-08T03:46:19.762Z","Status":{"Value":"completed"},"UpdatedAt":"2025-08-08T03:46:19.762Z"},"Type":{"Value":"Porting"}},"PortingRecommendationAssessmentDetails":{"OutputLocation":{"Bucket":"qnet-us-east-1-gamma-temp-artifacts","File":"PA/02814cec-298c-48d7-875b-f5d1f7c280d2/recommendation-result.json","SseKmsKey":null}},"ResponseMetadata":{"RequestId":"7db3bc5c-6386-424f-a094-5cfd0877cd47","Metadata":{},"ChecksumAlgorithm":0,"ChecksumValidationStatus":0},"ContentLength":392,"HttpStatusCode":200}
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Fetched recommendationResult 02814cec-298c-48d7-875b-f5d1f7c280d2. get response {"OperationSummary":{"Id":"02814cec-298c-48d7-875b-f5d1f7c280d2","StatusDetails":{"EndedAt":"2025-08-08T03:46:19.762Z","Error":null,"Progress":null,"StartedAt":"2025-08-08T03:46:19.762Z","Status":{"Value":"completed"},"UpdatedAt":"2025-08-08T03:46:19.762Z"},"Type":{"Value":"Porting"}},"PortingRecommendationAssessmentDetails":{"OutputLocation":{"Bucket":"qnet-us-east-1-gamma-temp-artifacts","File":"PA/02814cec-298c-48d7-875b-f5d1f7c280d2/recommendation-result.json","SseKmsKey":null}},"ResponseMetadata":{"RequestId":"7db3bc5c-6386-424f-a094-5cfd0877cd47","Metadata":{},"ChecksumAlgorithm":0,"ChecksumValidationStatus":0},"ContentLength":392,"HttpStatusCode":200}
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Services.S3Service: Getting object PA/02814cec-298c-48d7-875b-f5d1f7c280d2/recommendation-result.json from bucket qnet-us-east-1-gamma-temp-artifacts.
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.AtsServiceHandler: PrepareRecommendationOutput completed.
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Finish GetRecommendationResultAsync With Completed Status
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.PASCCompatibilityCheckerHandler: Compatibility checking task(s) completed.
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: _compatibilityCheckerHandler.Check process time : 6 seconds for project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj without cache
+[2025-08-08 03:46:21 ERR] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.CacheService: No cache file path has been defined. 
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Not using the private checker, this is a fake one
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Complete: Compatibility assessment of project /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.csproj
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: CallerInfo: PortingAssistantAnalysisHandler.AnalyzeProject
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory used before collection:       46,893,384
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory used after full collection:   40,771,816
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory Consumption after AnalyzeProjects: 
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: GC total memory in MB: 38.88
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total private memory allocated for current process that cannot be shared with other processes in MB: 397.11
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Total working set (physical) memory including both shared and private data used by current process in MB: 310.41
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak working set (physical) memory including both shared and private data used by current process in MB: 311.83
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Peak virtual memory used by current process in MB: 268861.60
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Complete: Compatibility assessment of solution with pre-analyzed results for : /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/transformedCode/sourceCode/EFFramework.sln
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: CallerInfo: PortingAssistantAnalysisHandler.AnalyzeSolution
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory used before collection:       40,829,384
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Memory used after full collection:   40,412,656
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Reports.ReportExporter: file generated at: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/EFFramework-analyze/solution-analyze/EFFramework/EFFramework-api-analysis.json
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Service.Client.Reports.ReportExporter: file generated at: /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/EFFramework-analyze/solution-analyze/EFFramework/EFFramework-package-analysis.json
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Start assessing for Linux readiness...
+[2025-08-08 03:46:21 DBG] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 PortingAssistant.Client.Analysis.PortingAssistantAnalysisHandler: Parsing 1 feature assembly metadata file(s)...
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Finished assessing for Linux readiness.
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Start generating the Linux readiness report...
+[2025-08-08 03:46:21 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Found 3 Linux readiness recommendations for Overview.
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Generated Linux readiness report to path '/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/linuxReadinessReports/LinuxReadinessReport-combined.csv'
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Found 3 Linux readiness recommendations for project 'EFFramework'.
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Generated Linux readiness report to path '/tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/linuxReadinessReports/LinuxReadinessReport-EFFramework.csv'
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Finished generating the Linux readiness report.
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Generation of transform summary succeeded.
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Step updates: {"planStepId":"ReportGeneration","name":"Generating transformation summary","description":"Summary generated successfully.","status":"SUCCEEDED","startTime":1754624773390,"endTime":1754624782048,"version":"v1"}, notification type: PlanSubStepUpdatedV1
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CreateArtifactUploadUrl
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: db103c39b47fdd5259782213f976ccb83bd056e670e15d6579974d7528c3e863
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ae9566a46d0492d9f18754058d2c9e3a1348276fecee664a308b9ce17851ea29
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: db103c39b47fdd5259782213f976ccb83bd056e670e15d6579974d7528c3e863
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ae9566a46d0492d9f18754058d2c9e3a1348276fecee664a308b9ce17851ea29
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 90.1531ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: 4e386340-352b-4f21-a490-3fa9362d0783
+Content-Type: application/json
+Content-Length: 2139
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 90.8683ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: 4e386340-352b-4f21-a490-3fa9362d0783
+Content-Type: application/json
+Content-Length: 2139
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl response headers
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - 4e386340-352b-4f21-a490-3fa9362d0783
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"contentDigest":{"sha256":"QVHHWzfGUgKSxI4cdWDxk8/anbkN2f+jfSvQbHgPd+Y="},"artifactReference":{"artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"}},"visibility":"INTERNAL"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034622Z
+x-amz-content-sha256 - db103c39b47fdd5259782213f976ccb83bd056e670e15d6579974d7528c3e863
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=ae9566a46d0492d9f18754058d2c9e3a1348276fecee664a308b9ce17851ea29
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - 4e386340-352b-4f21-a490-3fa9362d0783
+
+
+CreateArtifactDownloadUrlResponse: "0d9941f7-3150-4d1b-892d-a114f5e56811"
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/0d9941f7-3150-4d1b-892d-a114f5e56811/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIBEk%2Fjr%2FtNYD7ERIHLL53xv3cfV%2FLuHfgNvj5uCZCh4qAiEAikeL9hHjK4MOsSEIOpWfSiJiY0MnenH4mIVqElatm40qpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDKOTdGRuxMuE8mnMryr5AfpRkAM0Ifb6mM5QNXdz56deptbCG7KEkdkQkLqWA0FS0Jkef9IUWElWLeowJL5grSJajzOnwDrC75V%2BAJxl%2B7mne08ST04ZgWR8qQGlL%2FqGuOLi%2FHjeBXiGndTxhbBUb4fOlzJVlYDG5SgTU1%2BXcgJFj9pLJFom61if7G%2BxembvqqcEJwb%2FczNB1hfQ9l%2BtqFfQFeUBFvcnWHCbWuiBrkaFOb6nNhGMwufNcgg6jgcjCFco4ofRpsRHqDRPiiE%2Bf3t4uUrYBli62qcTmZJyl2Af3SMmNAwVMLGxTaGXmsS6b%2FhOv8KA5527oEKFeo7IelhrLJVnRZ8xkDCO5tXEBjqPAaDiGtIWeWnD5%2B34h8%2FA6CmbsAWOAS11I7VUlA%2BJ3V8gGfULGqlplsgXfw%2F9U6fyrc0aCwyiWXUUnmd9y3ew6VibDKp1feYtXay6%2FB4OxEhRV9JMANj5F7cV40b5tojbmRcUBdzo2K779wFYDJGrrHmSwU2DO8P%2BTbFMdLKnNSGGDz8A6q5kfFxpSHaw8Xll&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034622Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACPDPWGAKI%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=66212f129183b87ab28a37cbcdd7a0df4a1fdab5ae1e1f7a8d05ad1facbeeed2
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: QVHHWzfGUgKSxI4cdWDxk8/anbkN2f+jfSvQbHgPd+Y=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/0d9941f7-3150-4d1b-892d-a114f5e56811/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJHMEUCIBEk%2Fjr%2FtNYD7ERIHLL53xv3cfV%2FLuHfgNvj5uCZCh4qAiEAikeL9hHjK4MOsSEIOpWfSiJiY0MnenH4mIVqElatm40qpQIInf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwzMTExNDE1NjQ0MjAiDKOTdGRuxMuE8mnMryr5AfpRkAM0Ifb6mM5QNXdz56deptbCG7KEkdkQkLqWA0FS0Jkef9IUWElWLeowJL5grSJajzOnwDrC75V%2BAJxl%2B7mne08ST04ZgWR8qQGlL%2FqGuOLi%2FHjeBXiGndTxhbBUb4fOlzJVlYDG5SgTU1%2BXcgJFj9pLJFom61if7G%2BxembvqqcEJwb%2FczNB1hfQ9l%2BtqFfQFeUBFvcnWHCbWuiBrkaFOb6nNhGMwufNcgg6jgcjCFco4ofRpsRHqDRPiiE%2Bf3t4uUrYBli62qcTmZJyl2Af3SMmNAwVMLGxTaGXmsS6b%2FhOv8KA5527oEKFeo7IelhrLJVnRZ8xkDCO5tXEBjqPAaDiGtIWeWnD5%2B34h8%2FA6CmbsAWOAS11I7VUlA%2BJ3V8gGfULGqlplsgXfw%2F9U6fyrc0aCwyiWXUUnmd9y3ew6VibDKp1feYtXay6%2FB4OxEhRV9JMANj5F7cV40b5tojbmRcUBdzo2K779wFYDJGrrHmSwU2DO8P%2BTbFMdLKnNSGGDz8A6q5kfFxpSHaw8Xll&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034622Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACPDPWGAKI%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=66212f129183b87ab28a37cbcdd7a0df4a1fdab5ae1e1f7a8d05ad1facbeeed2
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: QVHHWzfGUgKSxI4cdWDxk8/anbkN2f+jfSvQbHgPd+Y=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 100.8542ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+x-amz-id-2: x3fGlpjoNqd62MvIiwvH+yy7OyqrSuPAYgQ5V1KDiE0rSPJoCl+rz27392tetDLEyQaUN2x2Yr6p+m6W2l1tkSm3woytGKsKPE54LztXYh8=
+x-amz-request-id: HMEKTBFV4P1Z9WEH
+Date: Fri, 08 Aug 2025 03:46:23 GMT
+x-amz-version-id: HDEbEZy3dwPpVd6HTcTgA6Pu7AWiQbsc
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzBkOTk0MWY3LTMxNTAtNGQxYi04OTJkLWExMTRmNWU1NjgxMS8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "6cfccf5ed4b9fb8f94aa9bd92853826f"
+x-amz-checksum-sha256: QVHHWzfGUgKSxI4cdWDxk8/anbkN2f+jfSvQbHgPd+Y=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 101.7459ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+x-amz-id-2: x3fGlpjoNqd62MvIiwvH+yy7OyqrSuPAYgQ5V1KDiE0rSPJoCl+rz27392tetDLEyQaUN2x2Yr6p+m6W2l1tkSm3woytGKsKPE54LztXYh8=
+x-amz-request-id: HMEKTBFV4P1Z9WEH
+Date: Fri, 08 Aug 2025 03:46:23 GMT
+x-amz-version-id: HDEbEZy3dwPpVd6HTcTgA6Pu7AWiQbsc
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzBkOTk0MWY3LTMxNTAtNGQxYi04OTJkLWExMTRmNWU1NjgxMS8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "6cfccf5ed4b9fb8f94aa9bd92853826f"
+x-amz-checksum-sha256: QVHHWzfGUgKSxI4cdWDxk8/anbkN2f+jfSvQbHgPd+Y=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CompleteArtifactUploadUrl
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 658a33a5847784a0d8e1ef337223b7df2918cd986c05bdd4fa192bf05816cd9b
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=291cf2b6db853ab17f20d1b25aac194daa70c1ebaa03da48b9a1cfdafdd4d116
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 658a33a5847784a0d8e1ef337223b7df2918cd986c05bdd4fa192bf05816cd9b
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=291cf2b6db853ab17f20d1b25aac194daa70c1ebaa03da48b9a1cfdafdd4d116
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 111.6946ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: c01d0e9d-cf12-4db7-ae25-c9a359e05017
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 112.6681ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: c01d0e9d-cf12-4db7-ae25-c9a359e05017
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CompleteArtifactUpload: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"artifactId":"0d9941f7-3150-4d1b-892d-a114f5e56811"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034622Z
+x-amz-content-sha256 - 658a33a5847784a0d8e1ef337223b7df2918cd986c05bdd4fa192bf05816cd9b
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=291cf2b6db853ab17f20d1b25aac194daa70c1ebaa03da48b9a1cfdafdd4d116
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - c01d0e9d-cf12-4db7-ae25-c9a359e05017
+
+
+CreateArtifactDownloadUrlResponse: {"artifactId":"0d9941f7-3150-4d1b-892d-a114f5e56811","artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"},"artifactCreatedTimestamp":1754624.782,"artifactExpiryTimestamp":2069984.782,"artifactLabel":"default"}
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Successfully wrote unit test results to: /tmp/tempfspartition/QnetTransformArtifacts/unittest.json
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : HTML report generated successfully:
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Step updates: {"planStepId":"ReportGeneration","name":"Packaging transformed code","description":"Packaging generated artifacts.","status":"IN_PROGRESS","startTime":1754624782454,"endTime":0,"version":"v1"}, notification type: PlanSubStepUpdatedV1
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CreateArtifactUploadUrl
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 49b40bea266927095c3d5e4548cbd72cce76aba51d96b0d7f6ed8f1e24f30d05
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1d2bb27ff7536f67aa237b8a7a226bbb9c8c8172afdbada1de1bad3ecec4e18
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 49b40bea266927095c3d5e4548cbd72cce76aba51d96b0d7f6ed8f1e24f30d05
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1d2bb27ff7536f67aa237b8a7a226bbb9c8c8172afdbada1de1bad3ecec4e18
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 259.7031ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: bfc03e87-5927-4c39-9935-b2346f8fadef
+Content-Type: application/json
+Content-Length: 2147
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 260.4108ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: bfc03e87-5927-4c39-9935-b2346f8fadef
+Content-Type: application/json
+Content-Length: 2147
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Create Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl response headers
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - bfc03e87-5927-4c39-9935-b2346f8fadef
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CreateArtifactUploadUrl: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"contentDigest":{"sha256":"Hy0Co9ZWiGmXT21gTuN2k09EPOCyFtbM5ApE8ijjPxw="},"artifactReference":{"artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"}},"visibility":"INTERNAL"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CreateArtifactUploadUrl
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034622Z
+x-amz-content-sha256 - 49b40bea266927095c3d5e4548cbd72cce76aba51d96b0d7f6ed8f1e24f30d05
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=a1d2bb27ff7536f67aa237b8a7a226bbb9c8c8172afdbada1de1bad3ecec4e18
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - bfc03e87-5927-4c39-9935-b2346f8fadef
+
+
+CreateArtifactDownloadUrlResponse: "0bd17a22-8f2b-423a-8e68-b345bed449ce"
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/0bd17a22-8f2b-423a-8e68-b345bed449ce/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJGMEQCICCEJ%2Bfbhz27m3p3AX754mv2kk6Zn%2F%2F1tqv%2FBP9cryEoAiAHpVgtfv9bxNfryyVBcacC2FjMotJ9FZRCsjoVfVYmXyqlAgid%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDMxMTE0MTU2NDQyMCIMvCftX%2FLl3gRlK7RWKvkB1WloWa5MTLkiXYmEP%2BdWbRpSHtOL57IOF7kcEbVu0Rpm57ILUTcsf2daTnaG3qyXe8oomu3li8Q3tXIZXxPdWwxrokIv2xfK3AACKzdzt4yPa1LG%2BRKdEmdGWlGueXT8UsPXybSdiGVaPW%2F%2BvjxWa51%2FFliFea%2F%2FW3HcoIJM3lcvawl2grXU6%2FXGBjLF0S6gIDJ%2B6AGsGKQ70P0%2BqjEWfHE9wFBNGfMjZrYEfOtfeaDjbFM7%2FN5wA%2BR8LIhqcAdko2Hdo8lUGr54gae8iJISxZ6UYtxqejM83trXZ0pv9HJPQbvwq77Qq%2FmW96yBT2frEOZ35tkcgHQsMI7m1cQGOpABQbtj5z0MrwXbm11a19OgNZDxLGJZbbYVrhMSB%2BIvhmO0zVkh%2BBB9k%2Fz4JFQA389F%2Fr8YOsQbmmG1xmJowaFP7fQ37XCg72iD8usjyM5hEc1Rh%2B2KwS6wigNfCvOxtvR9za8u9229yeD9rZ0AB5qMNDFDHU6ONblst4AsCFPXvVXVJ6rTruqTVpec6Th6oZIg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034622Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACHEX74DZJ%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=a5c64545d246f8733cb6af8127887b70c363f5804eb7a64da5da5286efe0b3bb
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: Hy0Co9ZWiGmXT21gTuN2k09EPOCyFtbM5ApE8ijjPxw=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request PUT https://aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com/06742e4f-c17f-4c48-9ba1-0e3e3238e9b3/ffc1a192-fbfc-4b97-81f7-3270683fb2d9/0bd17a22-8f2b-423a-8e68-b345bed449ce/0?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGQaCXVzLWVhc3QtMSJGMEQCICCEJ%2Bfbhz27m3p3AX754mv2kk6Zn%2F%2F1tqv%2FBP9cryEoAiAHpVgtfv9bxNfryyVBcacC2FjMotJ9FZRCsjoVfVYmXyqlAgid%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDMxMTE0MTU2NDQyMCIMvCftX%2FLl3gRlK7RWKvkB1WloWa5MTLkiXYmEP%2BdWbRpSHtOL57IOF7kcEbVu0Rpm57ILUTcsf2daTnaG3qyXe8oomu3li8Q3tXIZXxPdWwxrokIv2xfK3AACKzdzt4yPa1LG%2BRKdEmdGWlGueXT8UsPXybSdiGVaPW%2F%2BvjxWa51%2FFliFea%2F%2FW3HcoIJM3lcvawl2grXU6%2FXGBjLF0S6gIDJ%2B6AGsGKQ70P0%2BqjEWfHE9wFBNGfMjZrYEfOtfeaDjbFM7%2FN5wA%2BR8LIhqcAdko2Hdo8lUGr54gae8iJISxZ6UYtxqejM83trXZ0pv9HJPQbvwq77Qq%2FmW96yBT2frEOZ35tkcgHQsMI7m1cQGOpABQbtj5z0MrwXbm11a19OgNZDxLGJZbbYVrhMSB%2BIvhmO0zVkh%2BBB9k%2Fz4JFQA389F%2Fr8YOsQbmmG1xmJowaFP7fQ37XCg72iD8usjyM5hEc1Rh%2B2KwS6wigNfCvOxtvR9za8u9229yeD9rZ0AB5qMNDFDHU6ONblst4AsCFPXvVXVJ6rTruqTVpec6Th6oZIg&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20250808T034622Z&X-Amz-SignedHeaders=content-type%3Bhost%3Bx-amz-checksum-sha256%3Bx-amz-expected-bucket-owner%3Bx-amz-server-side-encryption%3Bx-amz-server-side-encryption-aws-kms-key-id%3Bx-amz-server-side-encryption-context&X-Amz-Credential=ASIAUQ4L3QACHEX74DZJ%2F20250808%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Expires=1800&X-Amz-Signature=a5c64545d246f8733cb6af8127887b70c363f5804eb7a64da5da5286efe0b3bb
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: aws-transform-temp-us-east-1-5954b536ad3.s3.amazonaws.com
+x-amz-checksum-sha256: Hy0Co9ZWiGmXT21gTuN2k09EPOCyFtbM5ApE8ijjPxw=
+x-amz-expected-bucket-owner: 588738592410
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsIndvcmtzcGFjZUlkIjoiMDY3NDJlNGYtYzE3Zi00YzQ4LTliYTEtMGUzZTMyMzhlOWIzIn0=
+Content-Type: application/json
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 62.9789ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+x-amz-id-2: /5rwy5/dto9gW/2xe4msWDl/xGrcdTznsAH4/WNZgIni9PfjqX7fNlX99Xe4vnVHQH+b7Bl4LXiRwBUnHxMMAJDEPHL8KyRz4dCfavJymEA=
+x-amz-request-id: HMESP86GA0C3FEFW
+Date: Fri, 08 Aug 2025 03:46:23 GMT
+x-amz-version-id: MmJtwcMPUHRjtfWnSOykC_PgraI.IuyE
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzBiZDE3YTIyLThmMmItNDIzYS04ZTY4LWIzNDViZWQ0NDljZS8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "3119c7b28b782409b77ab13a3186accc"
+x-amz-checksum-sha256: Hy0Co9ZWiGmXT21gTuN2k09EPOCyFtbM5ApE8ijjPxw=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 63.8887ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+x-amz-id-2: /5rwy5/dto9gW/2xe4msWDl/xGrcdTznsAH4/WNZgIni9PfjqX7fNlX99Xe4vnVHQH+b7Bl4LXiRwBUnHxMMAJDEPHL8KyRz4dCfavJymEA=
+x-amz-request-id: HMESP86GA0C3FEFW
+Date: Fri, 08 Aug 2025 03:46:23 GMT
+x-amz-version-id: MmJtwcMPUHRjtfWnSOykC_PgraI.IuyE
+x-amz-server-side-encryption: aws:kms
+x-amz-server-side-encryption-aws-kms-key-id: arn:aws:kms:us-east-1:711387114561:key/1adab0dc-f73d-43c8-92c4-19c627733e41
+x-amz-server-side-encryption-context: eyJqb2JJZCI6ImZmYzFhMTkyLWZiZmMtNGI5Ny04MWY3LTMyNzA2ODNmYjJkOSIsImF3czpzMzphcm4iOiJhcm46YXdzOnMzOjo6YXdzLXRyYW5zZm9ybS10ZW1wLXVzLWVhc3QtMS01OTU0YjUzNmFkMy8wNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMvZmZjMWExOTItZmJmYy00Yjk3LTgxZjctMzI3MDY4M2ZiMmQ5LzBiZDE3YTIyLThmMmItNDIzYS04ZTY4LWIzNDViZWQ0NDljZS8wIiwid29ya3NwYWNlSWQiOiIwNjc0MmU0Zi1jMTdmLTRjNDgtOWJhMS0wZTNlMzIzOGU5YjMifQ==
+ETag: "3119c7b28b782409b77ab13a3186accc"
+x-amz-checksum-sha256: Hy0Co9ZWiGmXT21gTuN2k09EPOCyFtbM5ApE8ijjPxw=
+x-amz-checksum-type: FULL_OBJECT
+Server: AmazonS3
+Content-Length: 0
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CompleteArtifactUploadUrl
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Starting CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Start processing HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 481f6562b7a9f8faede09fb7c29224de8c3f759a0b6ca294bde61454bef6249f
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=aa34c087f1b03d055146cc8d42c6bfc9e014926da29bf4232a42ff45f437da73
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Sending HTTP request POST https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev/
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Request Headers:
+Host: iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target: ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token: FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date: 20250808T034622Z
+x-amz-content-sha256: 481f6562b7a9f8faede09fb7c29224de8c3f759a0b6ca294bde61454bef6249f
+Authorization: AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=aa34c087f1b03d055146cc8d42c6bfc9e014926da29bf4232a42ff45f437da73
+Content-Type: application/json; charset=utf-8
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Received HTTP response headers after 91.5812ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.ClientHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: 04b15829-93d8-4022-8abe-f231c81a133b
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: End processing HTTP request after 92.2152ms - 200
+[2025-08-08 03:46:22 VRB] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 System.Net.Http.HttpClient.IRestClientUtils.LogicalHandler: Response Headers:
+Date: Fri, 08 Aug 2025 03:46:22 GMT
+Connection: keep-alive
+x-amzn-RequestId: 04b15829-93d8-4022-8abe-f231c81a133b
+Content-Type: application/json
+Content-Length: 265
+
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Completed CallApiAsync [Agentic Complete Upload URL Endpoint]
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : CompleteArtifactUpload: OK.
+URL: https://iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+Payload: {"requestContext":{"jobMetadata":{"jobId":"ffc1a192-fbfc-4b97-81f7-3270683fb2d9","workspaceId":"06742e4f-c17f-4c48-9ba1-0e3e3238e9b3"},"agentInstanceId":"68567a46-4be7-4764-a904-0783fd7a6cf5","authorizationToken":"TEMPORARY_AUTH_BYPASS"},"artifactId":"0bd17a22-8f2b-423a-8e68-b345bed449ce"}
+
+Request Headers:
+host - iad.gamma.agenticapi.elastic-gumby.ai.aws.dev
+X-Amz-Target - ElasticGumbyAgenticService.CompleteArtifactUpload
+X-Amz-Security-Token - FwoGZXIvYXdzEHUaDIQydfL2d8Mxys+/jCKzAb8eVHiM+BJOIWuegKXtPT2U72FbDsOtGS1submcfzN7Pnzu1dJyMWnCYkA1iH/2FN7ew3vmcP1WoKMsvMxyQ9zIa41Md+CeWaOPxVoKqSS4c6AJ37OB0gxDQ4KyNLcMhrZX0aKuaQzsi5HzmGXqTYx7NTkJFIVgpwgD32WRnlETXSo7IFOtur7JoPuiokR1EG6+8b6SINRfp/1772SAq/10E+XcgT7qYAzD8djqXUPuZrLGKL3k1cQGMh+b6dLGIxa3jnyaYyIecrexWIXIPcSAEl5TR4O2PS0k
+X-Amz-Date - 20250808T034622Z
+x-amz-content-sha256 - 481f6562b7a9f8faede09fb7c29224de8c3f759a0b6ca294bde61454bef6249f
+Authorization - AWS4-HMAC-SHA256 Credential=ASIAU6VTTGTCRYM6X5SF/20250808/us-east-1/eg-agenticapi/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date;x-amz-security-token;x-amz-target, Signature=aa34c087f1b03d055146cc8d42c6bfc9e014926da29bf4232a42ff45f437da73
+
+
+Response Headers:
+Date - Fri, 08 Aug 2025 03:46:22 GMT
+Connection - keep-alive
+x-amzn-RequestId - 04b15829-93d8-4022-8abe-f231c81a133b
+
+
+CreateArtifactDownloadUrlResponse: {"artifactId":"0bd17a22-8f2b-423a-8e68-b345bed449ce","artifactType":{"fileType":"JSON","categoryType":"INTERNAL","schemaType":"NotificationPayload"},"artifactCreatedTimestamp":1754624.782,"artifactExpiryTimestamp":2069984.782,"artifactLabel":"default"}
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Successfully created artifacts folder
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved file with path /tmp/tempfspartition/QnetTransformArtifacts/unittest.json to output folder
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved directory testResults to testResults
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved file with path /tmp/tempfspartition/QnetTransformArtifacts/MidTransformCode/summary.json to output folder
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Moved file with path /tmp/tempfspartition/QnetTransformArtifacts/summary.html to output folder
+[2025-08-08 03:46:22 INF] JobId=4edc9252-d2a3-4dba-96bf-ca7cc1635f20 : Log file: QnetTransform.CLI-20250808.txt
