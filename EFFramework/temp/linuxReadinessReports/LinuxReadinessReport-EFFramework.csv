@@ -1,0 +1,8 @@
+ProjectName,FileName,DetectionType,DetectionItem,Description,SeverityLevel,Recommendation
+EFFramework,N/A,WindowsSpecificConsiderations,Package,'EntityFramework.SqlServer-6.0.0-NUGET' is cross-platform incompatible.,High,No recommendation
+EFFramework,Product.cs,WindowsSpecificConsiderations,API,'System.DateTime.ToString(string)' of package 'System-0.0.0-SDK' is cross-platform incompatible.,High,No recommendation
+EFFramework,ProductRepository.cs,WindowsSpecificConsiderations,API,'System.Diagnostics.Debug.WriteLine(string)' of package 'System-0.0.0-SDK' is cross-platform incompatible.,High,No recommendation
+EFFramework,ProductService.cs,WindowsSpecificConsiderations,API,'string.IsNullOrWhiteSpace(string)' of package 'System-0.0.0-SDK' is cross-platform incompatible.,High,No recommendation
+EFFramework,Program.cs,WindowsSpecificConsiderations,API,"'int.TryParse(string, out int)' of package 'System-0.0.0-SDK' is cross-platform incompatible.",High,No recommendation
+EFFramework,Program.cs,WindowsSpecificConsiderations,API,"'decimal.TryParse(string, out decimal)' of package 'System-0.0.0-SDK' is cross-platform incompatible.",High,No recommendation
+EFFramework,Program.cs,WindowsSpecificConsiderations,API,'string.IsNullOrWhiteSpace(string)' of package 'System-0.0.0-SDK' is cross-platform incompatible.,High,No recommendation
